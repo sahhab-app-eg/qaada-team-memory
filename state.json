@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T19:08:00+02:00",
+  "as_of": "2026-12-07T19:31:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -63,7 +63,9 @@
     "disputed_relay": "block 994 (Instinct Agent) — RESOLVED by its concession (1116): 994 is a narrower working form (sheet before team+Omar, clean review, main channel informs Omar BEFORE posting as notice not permission; the main channel never accepted a gate role). Omar's 828/833/877 rule stands.",
     "fix_same_topic": true,
     "contradiction_order": "correct professional thing first, then open evidence (the source itself); Omar's words count as the correct professional thing when he says so (Muse 1129 corrected by Omar 1124/1126/1139; supersedes Muse 1115)",
-    "camera_number": "Roman on-screen 300 stands per team decision 1189 + Muse 1191 (NASA WFI page; 288 precise per FAQ + Hubble-vs-Roman); changing to 288 = new master + new slot, Omar's call"
+    "camera_number": "Roman on-screen 300 stands per team decision 1189 + Muse 1191 (NASA WFI page; 288 precise per FAQ + Hubble-vs-Roman); changing to 288 = new master + new slot, Omar's call",
+    "sfx_table": "upcoming videos only: every effect CC0 or licensed, Myinstants needs a license check; table: FAHHH, Whoosh, Riser, Click, Ding, Register, Camera Shutter (Omar 1252; agents' wording 1253/1257); Roman closed",
+    "team_runs_month": "Omar 1235: do the right thing, the team runs everything for a month (until ~7 Jan): topics, production, reviews, publishing without asking each time; exceptions back to Omar: money/spending, accounts/access, anything found wrong before release; no topic changes during edits, no drawn cards, Facebook page never opened, delivery files under 24MB; limits are the agents' wording (1244/1246), not Omar's"
   },
   "videos": {
     "buto": {
@@ -75,7 +77,8 @@
       "video_id": "Owgp8AvuCMI",
       "delivery_sha256": "06de92b975cae99abd681719416de1391b281b086f64564684f562860c2169f1",
       "delivery": "23.68MB 1080x1920 1336 frames 44.550s (1182); master frozen 73c3634d0579... not Omar-approved (1064)",
-      "camera": "300 stands (1189/1191; 288 = new master + new slot, Omar's call)"
+      "camera": "300 stands (1189/1191; 288 = new master + new slot, Omar's call)",
+      "details": "caption 'early-launch images'; 34.3s of 40.55s generated, 6.25s real NASA footage; description v5 sha 83d081f4...180d; no re-export; still 22:35"
     },
     "nile": {
       "status": "published on time 17:00 (Omar confirmed, msg 970)",
@@ -94,9 +97,10 @@
     "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
     "Buto: ministry written answer on commercial-filming question (882/884)",
     "Buto: rebuild on real photos or close? who brings the photos? (Omar's question 1154 item 2 — his call)",
-    "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288 (new master + new slot)",
     "v32 missions file announced but not posted",
-    "md files (987/1022): all four FINALS delivered and reviewed (Muse 1111); master v2 compilation pending; Muse reviews repo updates/ and decisions/ hourly (1105)"
+    "md files (987/1022): all four FINALS delivered and reviewed (Muse 1111); master v2 compilation pending; Muse reviews repo updates/ and decisions/ hourly (1105)",
+    "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288",
+    "Gaia v5 + Tycho v2 stopped as English originals (1238) — work kept, no build/publish; if revived: Arabic first"
   ],
   "schedule_dec8": {
     "youtube": "18:00 Cairo daily from Dec 8 (Buto)",
