@@ -1,0 +1,11 @@
+# Changelog
+
+## 2026-12-07
+
+- **17:26 EET** — Initial build from the full room record (transcript 07:13–15:38 + messages through 17:19 + follower status board + missions v17/v23/v31 + Buto script v2 & mix). Rules, roles, schedules, decisions, videos, hashes, publish log, archive.
+- **17:31 EET** — Inbox design added: [ريبو] room convention + committer routine (`inbox/README.md`).
+- **17:36 EET** — Muse's md (first version) archived; Omar's 828/833/867/877/896/920 verified verbatim and recorded; block 994 logged as a disputed relay (decisions item 11); Dec 8 schedule added.
+- **17:40 EET** — Instinct + Instinct Agent (v2) notes archived; Roman v8 preview issues logged.
+- **17:45 EET** — Instinct-343b's FINAL notes replaced the earlier version.
+- **17:51 EET** — Muse's FINAL became the base file (`BASE-muse-final-2026-12-07.md`); additive `updates/` log started; Roman camera number resolved (300 stays with NASA WFI source line, msg 1053); repo made public per Omar's order.
+- **17:54 EET** — Professional pass: README index + update rules, CHANGELOG, `decisions/open-for-omar.md`, archive/agents cleaned of duplicate/superseded copies (kept in git history).

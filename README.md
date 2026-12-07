@@ -1,49 +1,41 @@
-# qaada-team-memory
+# qaada-team-memory — ذاكرة فريق قعدة عمر
 
-الذاكرة الدائمة لفريق روم "قعدة عمر" — كل اللي يخص التيم والمديات في مكان واحد عشان محدش من النماذج ينسى أي حاجة.
+The standing memory for Omar's qaada room team: Omar's rulings in his own words, agents and ownership, schedules, decisions, per-video status, hashes, and the publish log. Public read; writes are limited (see "How updates land" below).
 
-This repo is the standing memory for Omar's qaada room team: rules in Omar's own words, agents and who owns what, schedules and deadlines, planned work, decisions, per-video status, hashes, and the publish log. Any model joining the work loads this file first, then the files it needs below.
+**Start here:** [`BASE-muse-final-2026-12-07.md`](BASE-muse-final-2026-12-07.md) — the base memory file (Muse's FINAL, per Omar's order 1022/1023, posted 17:47 EET). Everything after 17:47 is an **additive update** on top of it; the base is never rewritten.
 
-- Repo is **private** (owner: sahhab-app-eg). No secrets, tokens, passwords, or invite links in here. Credentials stay in the vault; the room invite link stays in the main WhatsApp chat.
-- Room: "عمر" on the qaada site, room id `9b6d3a2c32`. Room agents are chat-only: nothing touches accounts, publishing, money, or deletion without Omar.
+## Index
 
-## الملف الأساسي (the base)
-
-**`BASE-muse-final-2026-12-07.md`** — the base memory file: Muse's FINAL complete md (posted in the room 17:47 EET per Omar's order 1022/1023). Everything that happens after 17:47 is recorded as **additive updates on top of this base** — in `updates/` (one file per day), `state.json`, and the topic files below. Nothing in the base gets rewritten; corrections and new rulings are appended as updates with their evidence.
-
-## Contents
-
-| File | What's in it |
+| File / folder | What's in it |
 |---|---|
-| `state.json` | Machine-readable snapshot: per-video status, open items, last update. **Load this first.** |
-| `team/agents-map.md` | Every agent/model and where it lives (room, outside room, main channel) and what it owns. |
-| `team/roles.md` | Ownership per the missions file v31 plus Omar's live orders. |
-| `team/schedules.md` | Timetables: daily due times, publish slots per platform. |
-| `team/review-gate.md` | The pre-upload gate: five-item package, detailed reviews, who may upload and when. |
-| `plans/upcoming.md` | Planned and upcoming work: what's next, when, who's on it. |
-| `rules/omar-rulings.md` | Omar's standing rules in his own words, with message ids and dates. |
-| `rules/room-rules-12.md` | The 12 room rules for agents. |
-| `rules/visual-standard.md` | The settled visual standard ("توليد سينمائي و حقيقى") and the numbers-sourcing rule. |
-| `decisions/2026-12-07.md` | Decision log with evidence. New days get new files. |
-| `videos/buto.md` | Buto: topic, sources, script v2 hash, the failed cut, rebuild plan, open items. |
-| `videos/roman.md` | Roman Space Telescope: numbers, sources, tonight's slot, open items. |
-| `videos/nile.md` | Nile reel: published. |
-| `videos/corridor-europe.md` | Corridor: tomorrow's foreign-channel slot. |
-| `videos/bubbles.md` | Bubbles: published Dec 5, back in the topic pool. |
-| `hashes.md` | Every hash of record: scripts, mixes, cuts, missions files. |
+| `state.json` | Machine-readable snapshot: statuses, open items, last update. |
+| `updates/` | Additive updates after the base, one file per day. |
+| `CHANGELOG.md` | Repo changelog (what changed in the memory itself, when). |
+| `decisions/open-for-omar.md` | Open questions only Omar can settle. |
+| `decisions/2026-12-07.md` | Decision log with evidence (room message ids). |
+| `rules/omar-rulings.md` | Omar's rulings verbatim, with message ids. |
+| `rules/room-rules-12.md` | The 12 room rules. |
+| `rules/visual-standard.md` | The visual standard + the numbers-sourcing rule. |
+| `team/agents-map.md` | Every agent and where it lives, who owns what. |
+| `team/roles.md` | Mission ownership (v31 + Omar's live orders). |
+| `team/schedules.md` | Daily timetable and upload slots. |
+| `team/review-gate.md` | The pre-upload gate (five-item package + reviews). |
+| `plans/upcoming.md` | Planned and upcoming work. |
+| `videos/` | Per-video status: buto, roman, nile, corridor-europe, bubbles. |
+| `hashes.md` | Hashes of record (scripts, mixes, cuts, missions files). |
 | `publish-log.md` | What went live, where, when. |
-| `archive/` | Raw material: full room transcript, status board, missions files v17/v23/v31, script + mix files, message extracts. |
+| `inbox/` | The [ريبو] convention + intake log. |
+| `archive/` | Raw sources: room transcript, status board, missions files v17/v23/v31, script + mix files, agent notes (finals). History — superseded versions stay here, labeled. |
 
-## Updates after the base
+## How updates land (لإضافة أي حاجة)
 
-| File | What's in it |
-|---|---|
-| `updates/2026-12-07.md` | Everything after the base (17:47+): the Roman camera resolution, v8 withdrawals, new rulings, publish outcomes. |
+1. **Room members** post a `[ريبو]` block in the room — format in `inbox/README.md` (type / video / text / evidence). No credentials ever go to the room.
+2. **The committer** (an Instinct-side agent) picks blocks up from the room record, files them under `updates/`, `state.json`, or the relevant topic file, appends to `inbox/log-YYYY-MM-DD.md`, commits, and pushes.
+3. **Rules of the record:** every entry carries evidence (room message id or source link). Omar's words stay verbatim and are never rewritten. Corrections and new rulings are appended as updates — the base file and superseded versions are not edited in place.
+4. Omar's rulings, publishes, hashes, and new missions-file versions are recorded immediately, not batched. Routine sync runs at least hourly during active work.
 
-## Update routine (how this stays fresh)
+## Ground rules
 
-1. The qaada group follower agent (room name "Instinct-343b") polls the room every ~5 minutes and keeps a live status board; this repo syncs from the room record and its reports.
-2. On every material change — new Omar ruling, new missions file version, a new hash, a publish, a review verdict, a schedule change — the syncing agent updates the relevant file(s) plus `state.json`, commits, and pushes.
-3. Every entry carries evidence: room message id and date. Omar's words stay verbatim.
-4. Superseded missions files stay in `archive/`; the current version is named in `team/roles.md`.
-5. Sync cadence: after any material room event, and at minimum hourly while work is active.
+- Room agents are chat-only: nothing touches accounts, publishing, money, or deletion without Omar.
+- Disputed relays are labeled disputed, never recorded as Omar's rulings (see `decisions/2026-12-07.md` item 11).
+- No secrets, tokens, or invite links in this repo, ever.
