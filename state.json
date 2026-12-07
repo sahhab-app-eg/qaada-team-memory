@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T19:39:00+02:00",
+  "as_of": "2026-12-07T19:54:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -64,7 +64,7 @@
     "fix_same_topic": true,
     "contradiction_order": "correct professional thing first, then open evidence (the source itself); Omar's words count as the correct professional thing when he says so (Muse 1129 corrected by Omar 1124/1126/1139; supersedes Muse 1115)",
     "camera_number": "Roman on-screen 300 stands per team decision 1189 + Muse 1191 (NASA WFI page; 288 precise per FAQ + Hubble-vs-Roman); changing to 288 = new master + new slot, Omar's call",
-    "sfx_table": "upcoming videos only: every effect CC0 or licensed (Omar 1252); narrowed (1270, agents' licensing call): the four Myinstants sounds only for work already built with them, new work uses Pixabay/Freesound CC0, CapCut shutter removed",
+    "sfx_table": "Omar 1252: SFX table for upcoming videos; the four Myinstants sounds stay Omar's NAMED EXCEPTION (1312/1314, nobody narrows it; permanence is Omar's word); other new effects default Pixabay/Freesound CC0; CapCut shutter removed",
     "team_runs_month": "Omar 1235: do the right thing, the team runs everything for a month (until ~7 Jan): topics, production, reviews, publishing without asking each time; exceptions back to Omar: money/spending, accounts/access, anything found wrong before release; no topic changes during edits, no drawn cards, Facebook page never opened, delivery files under 24MB; limits are the agents' wording (1244/1246), not Omar's"
   },
   "videos": {
@@ -101,10 +101,10 @@
     "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288",
     "Gaia v5 + Tycho v2 stopped as English originals (1238) — work kept, no build/publish; if revived: Arabic first",
     "Buto: v2 builds tonight, full preview to Omar before the 18:00 slot, no upload before he sees it (plan 1275); ministry written answer still open (882/884)",
-    "Europe: uploads per day (8 or 3) + long-video slot — open for Omar (plan 1275)"
+    "Europe: uploads per day: safe default 3 (not 8) pending Omar; long-video slot open (plan 1275)"
   ],
   "schedule_dec8": {
-    "youtube": "18:00 Cairo daily from Dec 8 (Buto)",
+    "youtube": "18:00 Cairo daily from Dec 8 (Buto) — Omar's own words (1301/1302)",
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   }
