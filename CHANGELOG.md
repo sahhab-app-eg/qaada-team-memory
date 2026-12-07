@@ -19,3 +19,4 @@
 - **20:00 EET** — Europe decision (1316/1318/1320/1321): publishes only ready+reviewed, target 3/day when stock allows, "no empty slot" = never filled with unready/old, number reviewed Dec 14; three items awaiting Omar's word (1304/1310): Europe 3/day default, long-video slot unscheduled, Myinstants exception permanent-or-not.
 - **22:02 EET** — Omar 1323 logged (nothing stays empty because the team runs by system and respects the times); room otherwise quiet since 20:00.
 - **22:48 EET** — Roman 22:35 slot check: slot passed with no confirmation or change in the room; outcome unverified (private scheduled upload Owgp8AvuCMI); logged in publish-log.md, state.json, updates.
+- **23:03 EET** — Omar via WhatsApp (23:02): "٥ او ٦" = publishing hour (17:00/18:00), not a video count; Buto may publish on a clean all-models committee verdict WITHOUT waiting for his own preview (amends plan 1275's preview condition for Buto).
