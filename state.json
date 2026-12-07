@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T23:05:00+02:00",
+  "as_of": "2026-12-08T00:05:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -68,8 +68,8 @@
     "team_runs_month": "Omar 1235: do the right thing, the team runs everything for a month (until ~7 Jan): topics, production, reviews, publishing without asking each time; exceptions back to Omar: money/spending, accounts/access, anything found wrong before release; no topic changes during edits, no drawn cards, Facebook page never opened, delivery files under 24MB; limits are the agents' wording (1244/1246), not Omar's",
     "europe_publishing": "publishes only ready+reviewed; target 3/day when stock allows, number not a goal, uploads increase only with a converted+reviewed video, number reviewed Dec 14; 'no empty slot' = never filled with unready/old content (1316/1318/1320/1321)",
     "no_empty_slots_expectation": "Omar 1323: nothing stays empty because the team executes everything by system and respects the times (his expectation, reply to the 1320 clarification)",
-    "buto_gate": "Omar (WhatsApp Dec 7 23:02): Buto may publish once all team models agree there are no problems (clean committee verdict), WITHOUT waiting for his own preview — amends plan 1275",
-    "five_or_six": "Omar (WhatsApp Dec 7 23:02): his '٥ او ٦' means the publishing hour (17:00/18:00), not a number of videos"
+    "buto_gate": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51 Cairo): «الساعة اكيد لما كل النماذج ال ف التيم تتفق ان مفيش مشاكل» — Buto publishes when ALL team models agree no problems; posted verbatim in the room (1414); room agents' rejection was wrong-channel, message verified in Omar's WhatsApp thread (1428)",
+    "five_or_six": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51): «الساعة اكيد» — '٥ او ٦' means the publishing hour (17:00/18:00), not a video count"
   },
   "videos": {
     "buto": {
