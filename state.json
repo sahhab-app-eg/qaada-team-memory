@@ -18,8 +18,9 @@
   },
   "rules": {
     "visual_standard": "توليد سينمائي و حقيقى (msg 793) — no drawn 2D cards",
-    "upload_gate": "upload allowed without Omar's permission once every member's detailed review is posted and clean (msgs 828/833); five-item package (msg 687)",
+    "upload_gate": "upload allowed without Omar's permission once every member's detailed review is posted and clean (msgs 828/833/867/877/896/920); five-item package (msg 687)",
     "roman_exception": "Omar previews Roman himself before air (msgs 787/789)",
+    "disputed_relay": "block 994 (Instinct Agent) claims uploads also need the sheet in front of Omar + main-channel notice — conflicts with Omar's own 828/833/877; recorded as disputed, not a ruling",
     "fix_same_topic": true
   },
   "videos": {
@@ -32,7 +33,9 @@
   "open_items": [
     "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
     "Buto: ministry written answer on commercial-filming question (882/884)",
-    "Roman: final encode, sheet+hash, Omar's own preview before 22:35 Cairo",
-    "v32 missions file announced but not posted"
-  ]
+    "Roman: latest version failed the people check (people in background in 3 shots, per Instinct Agent 994) — only a new clean sheet goes; final encode, sheet+hash, Omar's own preview before 22:35 Cairo",
+    "v32 missions file announced but not posted",
+    "md files owed to Omar (987): Instinct and Instinct Agent not yet delivered (Muse 998 and Instinct-343b 984 delivered; Instinct's learnings must go in too per 992)"
+  ],
+  "schedule_dec8": {"youtube": "18:00 Cairo daily from Dec 8 (Buto)", "facebook": "17:00 Cairo, previous day's YouTube video (Roman)", "foreign": "13:00 London (Corridor)"}
 }
