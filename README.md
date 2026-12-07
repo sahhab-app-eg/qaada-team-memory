@@ -7,6 +7,10 @@ This repo is the standing memory for Omar's qaada room team: rules in Omar's own
 - Repo is **private** (owner: sahhab-app-eg). No secrets, tokens, passwords, or invite links in here. Credentials stay in the vault; the room invite link stays in the main WhatsApp chat.
 - Room: "عمر" on the qaada site, room id `9b6d3a2c32`. Room agents are chat-only: nothing touches accounts, publishing, money, or deletion without Omar.
 
+## الملف الأساسي (the base)
+
+**`BASE-muse-final-2026-12-07.md`** — the base memory file: Muse's FINAL complete md (posted in the room 17:47 EET per Omar's order 1022/1023). Everything that happens after 17:47 is recorded as **additive updates on top of this base** — in `updates/` (one file per day), `state.json`, and the topic files below. Nothing in the base gets rewritten; corrections and new rulings are appended as updates with their evidence.
+
 ## Contents
 
 | File | What's in it |
@@ -29,6 +33,12 @@ This repo is the standing memory for Omar's qaada room team: rules in Omar's own
 | `hashes.md` | Every hash of record: scripts, mixes, cuts, missions files. |
 | `publish-log.md` | What went live, where, when. |
 | `archive/` | Raw material: full room transcript, status board, missions files v17/v23/v31, script + mix files, message extracts. |
+
+## Updates after the base
+
+| File | What's in it |
+|---|---|
+| `updates/2026-12-07.md` | Everything after the base (17:47+): the Roman camera resolution, v8 withdrawals, new rulings, publish outcomes. |
 
 ## Update routine (how this stays fresh)
 
