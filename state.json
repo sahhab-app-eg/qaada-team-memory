@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T00:05:00+02:00",
+  "as_of": "2026-12-08T01:05:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -73,8 +73,10 @@
   },
   "videos": {
     "buto": {
-      "status": "rebuild v2 tonight; may publish on a clean all-models committee verdict WITHOUT Omar's preview (Omar, WhatsApp 23:02; amends plan 1275); earlier STOP 813",
-      "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565"
+      "status": "committee version READY (1438): gate PASS Critical 0/Major 1/Warnings 4 (1442/1444); full preview before 16:30, plan FB 17:00 + YT 18:00 Dec 8; publishable on clean committee verdict per Omar's verbatim WhatsApp 23:02 (anchored in-room by Omar 1443 + Muse 1446)",
+      "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565",
+      "committee_hash": "b428790dc1f9d8ba0f151595428950a64ec9d86424b1a8007a4e539a47fcd6bf",
+      "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k"
     },
     "roman": {
       "status": "PUBLISHED 21:51:12 Cairo Dec 7 (1342, YouTube's own timestamp; 349 views at check, AI label) — Omar himself edited the schedule earlier (1345/1346)",
@@ -105,7 +107,7 @@
     "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288",
     "Gaia v5 + Tycho v2 stopped as English originals (1238) — work kept, no build/publish; if revived: Arabic first",
     "Europe: uploads per day: safe default 3 (not 8) pending Omar; long-video slot open (plan 1275)",
-    "Buto: v2 builds tonight; publishable on clean committee verdict without Omar's preview (Omar 23:02); ministry written answer still open (882/884)"
+    "Buto: committee version ready (b428790d, gate PASS); full preview in room before 16:30; FB 17:00 + YT 18:00 Dec 8; ministry written answer still open (882/884)"
   ],
   "schedule_dec8": {
     "youtube": "18:00 Cairo daily from Dec 8 (Buto) — Omar's own words (1301/1302)",
