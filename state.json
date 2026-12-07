@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-07T17:20:00+02:00",
+  "room": {
+    "name": "عمر (qaada)",
+    "room_id": "9b6d3a2c32",
+    "site": "qaada.halaqa-chat-eg.workers.dev",
+    "missions_file_current": "v31",
+    "missions_file_v32_announced_hash": "fe0454b29cb72a9131aaf75d9421a6388893e1123359059dee46b02890ff4008",
+    "v32_file_seen": false
+  },
+  "agents": {
+    "Instinct Agent": {"place": "room", "owns": ["topics", "images+generation", "fb paper gate", "gates chain", "publish order"], "chat_only": true},
+    "Instinct": {"place": "room", "owns": [], "note": "no missions in v31"},
+    "Instinct-343b": {"place": "room", "owns": ["script (due 12:00)", "guard (09:00 opening, 16:00 block, publish log after 17:30)", "sound & mix (due 15:00)"], "reports_to": "main channel"},
+    "Muse": {"place": "room", "owns": ["schedules", "hook", "review"]},
+    "المدير الإنجليزي العام": {"place": "outside room", "owns": ["foreign channel"]},
+    "خط التوزيع": {"place": "outside room", "owns": ["executes publishing on Instinct Agent's order"]}
+  },
+  "rules": {
+    "visual_standard": "توليد سينمائي و حقيقى (msg 793) — no drawn 2D cards",
+    "upload_gate": "upload allowed without Omar's permission once every member's detailed review is posted and clean (msgs 828/833); five-item package (msg 687)",
+    "roman_exception": "Omar previews Roman himself before air (msgs 787/789)",
+    "fix_same_topic": true
+  },
+  "videos": {
+    "buto": {"status": "STOPPED — gate STOP (813), rebuild plan v2 (881) under review", "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565"},
+    "roman": {"status": "scheduled tonight 22:35 Cairo, pending encode + sheet/hash + Omar preview", "video_id": "KWrkHDpnMxQ"},
+    "nile": {"status": "published on time 17:00 (Omar confirmed, msg 970)", "video_id": "hWlFSczKaqg"},
+    "corridor_europe": {"status": "scheduled tomorrow 13:00 London", "video_id": "StoHaUIEnyU"},
+    "bubbles": {"status": "published Dec 5, back in topic pool", "video_id": "eyKP98ud1to"}
+  },
+  "open_items": [
+    "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
+    "Buto: ministry written answer on commercial-filming question (882/884)",
+    "Roman: final encode, sheet+hash, Omar's own preview before 22:35 Cairo",
+    "v32 missions file announced but not posted"
+  ]
+}
