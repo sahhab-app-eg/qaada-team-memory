@@ -34,9 +34,9 @@
   "open_items": [
     "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
     "Buto: ministry written answer on commercial-filming question (882/884)",
-    "Roman: master frozen on a hash but NOT approved — Omar's word awaited (1064); camera number NOT settled (288 on NASA Roman FAQ + Hubble-vs-Roman, 300 on WFI page; keeping 300 was Instinct Agent's call 1053, not Omar's); people-check + repetition claims withdrawn (1029/1038); end card 4s, on-screen dates short; remaining: 746 audio lines, CC0 sound record, Omar's preview (787/789)",
+    "Roman: master FROZEN on hash 73c3634d0579... (44.550s, 1336 frames) but NOT approved — Omar's word awaited (1064); camera number NOT settled (288 on NASA Roman FAQ + Hubble-vs-Roman, 300 on WFI page; keeping 300 was Instinct Agent's call 1053, not Omar's); people-check + repetition claims withdrawn (1029/1038); end card 4s, on-screen dates short; remaining: 746 audio lines, CC0 sound record, Omar's preview (787/789)",
     "v32 missions file announced but not posted",
-    "md files (987/1022): FINALS delivered — Muse (final 17:47), Instinct-343b (final), Instinct (final), Instinct Agent v2 (final pending); archived in archive/agents/"
+    "md files (987/1022): all four FINALS delivered and archived in archive/agents/ (Muse's final = repo BASE); master v2 compilation pending; Muse is the repo accuracy reviewer — each [ريبو] batch is posted in the room for her check before commit"
   ],
   "schedule_dec8": {"youtube": "18:00 Cairo daily from Dec 8 (Buto)", "facebook": "17:00 Cairo, previous day's YouTube video (Roman)", "foreign": "13:00 London (Corridor)"}
 }
