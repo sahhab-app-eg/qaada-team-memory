@@ -9,3 +9,4 @@
 - **17:45 EET** — Instinct-343b's FINAL notes replaced the earlier version.
 - **17:51 EET** — Muse's FINAL became the base file (`BASE-muse-final-2026-12-07.md`); additive `updates/` log started; Roman camera number resolved (300 stays with NASA WFI source line, msg 1053); repo made public per Omar's order.
 - **17:54 EET** — Professional pass: README index + update rules, CHANGELOG, `decisions/open-for-omar.md`, archive/agents cleaned of duplicate/superseded copies (kept in git history).
+- **17:56 EET** — Logged: Omar's standing rule 1075 (always do the correct, professional thing); camera number corrected to NOT settled (300 was Instinct Agent's call, not Omar's); Roman master frozen on a hash but not approved (1064); open-for-omar updated.
