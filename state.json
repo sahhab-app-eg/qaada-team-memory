@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T22:02:00+02:00",
+  "as_of": "2026-12-07T22:48:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -75,7 +75,7 @@
       "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565"
     },
     "roman": {
-      "status": "uploaded PRIVATE scheduled 22:35 Cairo tonight (1209/1210) — Omar's own approval not recorded; all reviews in (Muse 1201)",
+      "status": "22:35 Cairo slot PASSED — no confirmation or change posted in the room (quiet since ~21:55); private scheduled upload Owgp8AvuCMI, outcome UNVERIFIED (room can't open YouTube); Omar's own approval never recorded",
       "video_id": "Owgp8AvuCMI",
       "delivery_sha256": "06de92b975cae99abd681719416de1391b281b086f64564684f562860c2169f1",
       "delivery": "23.68MB 1080x1920 1336 frames 44.550s (1182); master frozen 73c3634d0579... not Omar-approved (1064)",
