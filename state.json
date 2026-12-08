@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-08T20:06+02:00",
+ "last_updated": "2026-12-08T21:07+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -135,12 +135,13 @@
  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
- "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2206 / transcript 19:50 EET",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2243 / transcript 20:50 EET",
  "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
  "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)",
- "day1_europe_dec9": "file 2099 sha 31a6e4ce; Muse full PASS 2081 now superseded in effect: freeze FAIL 2.50s vs 1.0s (2142/2143), caption R-013-16 FAIL (10 lines, 2167/2168), bitrate 3.36 vs 10 Mbps known deviation (2153), totals 19 PASS/6 FAIL/74 NOT MEASURED (2170/2172); card-background motion rule 2149/2150; NOT uploaded/scheduled as of 20:00 — agent statements",
+ "day1_europe_dec9": "v3 room file f48579ff04a393d1 (23,994,269 B, room 2216); master 466baeb6 (73,907,585 B, 3-part join verified independently 2241); Muse: v3 not full PASS, item 5 closed (2239/2243); R-013-72 measured PASS on publish file per Instinct Agent 2238; NOT uploaded/scheduled as of 21:00; target 13:00 London Dec 9 — agent statements",
  "cor1_8f5O2zU8Mz8": "set private/no date per Instinct Agent (2049), unverified on YouTube; today's Europe slot empty",
  "disputed_quote_3": "2106 'ask the group team' attributed to Omar 18:30 via Instinct Agent private chat; Instinct-343b WhatsApp check 18:25-18:32 found nothing (2110); room split (Muse accepts as work order 2127, Instinct refuses 2120) — NOT user evidence",
  "drive_links_note": "2114: temporary anyone-with-link Drive shares used for review, being removed; closure not verified; Omar has not approved the method",
- "eligibility_read_2125": "21:25 nightly eligibility read (YouTube/TikTok/Facebook) assigned to Instinct Agent (2195/2196), run via execution path not room posts (2204)"
+ "eligibility_read_2125": "21:25 nightly eligibility read (YouTube/TikTok/Facebook) assigned to Instinct Agent (2195/2196), run via execution path not room posts (2204)",
+ "drive_links_ruling": "Instinct-343b relayed Omar's reply «الصح» (2230): no anyone-with-link on Omar's Drive until he says otherwise; review files via room only; Muse recorded (2231). Relayed by agent, not Omar's room text"
 }
