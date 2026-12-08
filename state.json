@@ -116,11 +116,11 @@
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   },
-  "last_updated": "2026-12-08T15:18:00+02:00",
+  "last_updated": "2026-12-08T16:15:00+02:00",
   "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
-  "buto_status": "nothing scheduled; candidate buto_v2_ship_v12 sha 6f48a1f9 (25,728,384 bytes) with full package in room (1707/1708/1712/1713/1691-1694/1773/1803); two verdicts in (1775/1795), awaiting four; ABHHEMb6evM private for good (1743)",
-  "corridor_dec8": "NOT published — 15:00 slot lost (1741), schedule pulled 14:20 (1714); defect claim retracted (1811); one verdict on de1ebfdd (1812); returns on four verdicts",
-  "europe_dec9": "TpQxwA3rfog slot line recorded (1607); subject to the same four-verdicts rule before it stands; yF2VubU24u8 deletion unconfirmed",
+  "buto_status": "four verdicts on 6f48a1f9 relayed with model names (1820/1837/1848/1849) — upload+schedule next per new order; review description mixup corrected (1840): live description 1043 chars hash 1689e275; still nothing scheduled",
+  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
+  "europe_dec9": "TpQxwA3rfog also unscheduled (1823) — nothing scheduled anywhere",
   "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
   "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)",
   "facebook_dec8_17": "DEFERRED — no proven allowed execution path (1632); moot since nothing is scheduled",
@@ -129,5 +129,7 @@
   "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)",
   "misc": "private old video 1u1ISyTSApo: private, no deletion today, not a standing rule (1688/1695)",
   "omar_in_room": "Omar active in room 14:17-15:05 (1697-1796): full-package review by all four agents BEFORE upload/schedule; he does not need to see it himself (1710); all of today schedules canceled (1766/1771)",
-  "disputed_quote": "claim \"تنزل تتراجع هنا و لو مظبوطه يتوافق عليها دون اذنى\" attributed to Omar by Instinct Agent (1739/1741) — NOT found in room or WhatsApp (14:44 search); disputed, not Omar evidence, not approval"
+  "disputed_quote": "claim \"تنزل تتراجع هنا و لو مظبوطه يتوافق عليها دون اذنى\" attributed to Omar by Instinct Agent (1739/1741) — NOT found in room or WhatsApp (14:44 search); disputed, not Omar evidence, not approval",
+  "omar_whatsapp_1537": "15:37:26 EET verbatim (verified phone_messages): do the professional right thing — covers Europe card content question only; card decision held until 09:00 Dec 9 (Muse 1874)",
+  "new_rules": "verdicts name video+caption hashes (1815); every verdict declares its measurement scope (1869/1870)"
 }
