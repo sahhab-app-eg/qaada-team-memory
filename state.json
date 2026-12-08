@@ -116,9 +116,9 @@
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   },
-  "last_updated": "2026-12-08T16:15:00+02:00",
+  "last_updated": "2026-12-08T17:20:00+02:00",
   "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
-  "buto_status": "four verdicts on 6f48a1f9 relayed with model names (1820/1837/1848/1849) — upload+schedule next per new order; review description mixup corrected (1840): live description 1043 chars hash 1689e275; still nothing scheduled",
+  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
   "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
   "europe_dec9": "TpQxwA3rfog also unscheduled (1823) — nothing scheduled anywhere",
   "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
@@ -131,5 +131,9 @@
   "omar_in_room": "Omar active in room 14:17-15:05 (1697-1796): full-package review by all four agents BEFORE upload/schedule; he does not need to see it himself (1710); all of today schedules canceled (1766/1771)",
   "disputed_quote": "claim \"تنزل تتراجع هنا و لو مظبوطه يتوافق عليها دون اذنى\" attributed to Omar by Instinct Agent (1739/1741) — NOT found in room or WhatsApp (14:44 search); disputed, not Omar evidence, not approval",
   "omar_whatsapp_1537": "15:37:26 EET verbatim (verified phone_messages): do the professional right thing — covers Europe card content question only; card decision held until 09:00 Dec 9 (Muse 1874)",
-  "new_rules": "verdicts name video+caption hashes (1815); every verdict declares its measurement scope (1869/1870)"
+  "new_rules": "verdicts name video+caption hashes (1815); every verdict declares its measurement scope (1869/1870)",
+  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
+  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
+  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
+  "committer_handover": "repo-builder expired 17:20:45 EET; replacement agent-01M9AME1M4SQZG1ZJ7VTM4T0KE takes over; watermark room ~2022 / transcript 17:09 EET"
 }
