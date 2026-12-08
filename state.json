@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T01:05:00+02:00",
+  "as_of": "2026-12-08T08:14:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -73,10 +73,11 @@
   },
   "videos": {
     "buto": {
-      "status": "committee version READY (1438): gate PASS Critical 0/Major 1/Warnings 4 (1442/1444); full preview before 16:30, plan FB 17:00 + YT 18:00 Dec 8; publishable on clean committee verdict per Omar's verbatim WhatsApp 23:02 (anchored in-room by Omar 1443 + Muse 1446)",
+      "status": "UPLOADED + scheduled 18:00 Cairo today (1494, nZ5BSVwJQMc, Daily Spark channel); independent check passed (1497); SRT closed, not publishing (1500); two confirmations due before 16:30 (Muse 1495)",
       "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565",
       "committee_hash": "b428790dc1f9d8ba0f151595428950a64ec9d86424b1a8007a4e539a47fcd6bf",
-      "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k"
+      "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k",
+      "video_id": "nZ5BSVwJQMc"
     },
     "roman": {
       "status": "PUBLISHED 21:51:12 Cairo Dec 7 (1342, YouTube's own timestamp; 349 views at check, AI label) — Omar himself edited the schedule earlier (1345/1346)",
