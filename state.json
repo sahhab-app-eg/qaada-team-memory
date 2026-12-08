@@ -116,6 +116,11 @@
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   },
-  "last_updated": "2026-12-08T10:15:00+02:00",
-  "europe_topic": "COSMOS (proposal 2) — chosen by Instinct Agent under announced delegation after the 09:15 vote did not happen; Muse verified and confirmed (room 1542/1543); brief delivered 09:58, delivery before 18:00; proposals 1 and 3 remain for Arabic"
+  "last_updated": "2026-12-08T11:15:00+02:00",
+  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
+  "buto_status": "WITHDRAWN from 18:00 schedule (1587); gate v13.10 on uploaded file FAIL Major 1 AUDIO_SILENCE (1592); stays private, not deleted (1590); fix list with owners (1595/1597)",
+  "corridor_dec8": "65f-3PYLaXY scheduled Dec 8 15:00 Cairo on Daily Spark Europe (1605/1606), master de1ebfdd00c5f150eddfdb888a626f40f20fb40a33bb9ea0771e45bef5ca16bc",
+  "europe_dec9": "yF2VubU24u8 wrong channel + missing end card — being deleted (1598/1599); replacement (master 64664c33, encode 63b88cf3, gate PASS) to upload before 18:00 today (1597)",
+  "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
+  "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)"
 }
