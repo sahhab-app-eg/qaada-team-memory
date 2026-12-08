@@ -116,15 +116,16 @@
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   },
-  "last_updated": "2026-12-08T13:16:00+02:00",
+  "last_updated": "2026-12-08T14:16:00+02:00",
   "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
-  "buto_status": "RE-UPLOADED as ABHHEMb6evM, scheduled public Dec 8 18:00 Cairo (1658); ship file buto_v2_ship_v10.mp4 sha 86451608, committee PASS + gate v13.11 PASS (1654/1655); final decision: publish as-is, no remix (1665); old b428790d/nZ5BSVwJQMc stays private",
-  "corridor_dec8": "65f-3PYLaXY publishes as-is 15:00 Cairo — no re-encode, 10 Mbps floor unachievable on upload route (1645/1646)",
-  "europe_dec9": "TpQxwA3rfog scheduled Dec 9 15:00 Cairo on Daily Spark Europe (slot line 2, 1607); yF2VubU24u8 deletion not yet confirmed in room",
+  "buto_status": "ABHHEMb6evM scheduled 18:00 (1658); caption/audio mismatch 3.35-12.08s found and confirmed (1678/1680), FIXED in final file with 4 proof frames (1690); awaiting schedule update onto new bytes per rule 1663 before 18:00",
+  "corridor_dec8": "65f-3PYLaXY publishes as-is 15:00 Cairo (1646); old 8bQHUge40CQ deletion CONFIRMED (1605)",
+  "europe_dec9": "TpQxwA3rfog full slot line (1607): master 64664c33d0f6ad5544e83c08ac6d25d41c0c9445076bc4db963fea922266baee, delivery 63b88cf370fc1cc974f876bfbd1c2c6eba768c09ae1acba742336f5aa2da7d39, description hash 0b48e8db, 2628 chars; yF2VubU24u8 deletion UNCONFIRMED as of 14:03",
   "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
   "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)",
   "facebook_dec8_17": "DEFERRED — no proven allowed execution path (1632)",
   "tiktok_facebook_access": "no working proven access (1629) — gap for Omar",
   "open_for_omar_new": "10 Mbps shorts floor unworkable (26,214,400-byte upload cap, ~3.9 Mbps for 50s) — amend or drop the constitution line (1647)",
-  "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)"
+  "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)",
+  "misc": "private old video 1u1ISyTSApo: private, no deletion today, not a standing rule (1688/1695)"
 }
