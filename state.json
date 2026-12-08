@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T08:14:00+02:00",
+  "as_of": "2026-12-08T09:14:00+02:00",
   "room": {
     "name": "عمر (qaada)",
     "room_id": "9b6d3a2c32",
@@ -69,11 +69,12 @@
     "europe_publishing": "publishes only ready+reviewed; target 3/day when stock allows, number not a goal, uploads increase only with a converted+reviewed video, number reviewed Dec 14; 'no empty slot' = never filled with unready/old content (1316/1318/1320/1321)",
     "no_empty_slots_expectation": "Omar 1323: nothing stays empty because the team executes everything by system and respects the times (his expectation, reply to the 1320 clarification)",
     "buto_gate": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51 Cairo): «الساعة اكيد لما كل النماذج ال ف التيم تتفق ان مفيش مشاكل» — Buto publishes when ALL team models agree no problems; posted verbatim in the room (1414); room agents' rejection was wrong-channel, message verified in Omar's WhatsApp thread (1428)",
-    "five_or_six": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51): «الساعة اكيد» — '٥ او ٦' means the publishing hour (17:00/18:00), not a video count"
+    "five_or_six": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51): «الساعة اكيد» — '٥ او ٦' means the publishing hour (17:00/18:00), not a video count",
+    "gate_final": "any fail naming a specific defect in the file, any time before publish = video does NOT publish, schedule removed; the fix deadline (16:30 today) is for FIXING, not for accepting defects (1533, Muse 1534); schedule-cancel hand is the uploading channel, not the room (1509/1513/1517)"
   },
   "videos": {
     "buto": {
-      "status": "UPLOADED + scheduled 18:00 Cairo today (1494, nZ5BSVwJQMc, Daily Spark channel); independent check passed (1497); SRT closed, not publishing (1500); two confirmations due before 16:30 (Muse 1495)",
+      "status": "uploaded + scheduled 18:00 Cairo (1494); description unchanged — scarab covered by the paper DOI (1529); burned-caption proof frame 600 (1528); gate rule 1533; two confirmations due before 16:30 (1495)",
       "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565",
       "committee_hash": "b428790dc1f9d8ba0f151595428950a64ec9d86424b1a8007a4e539a47fcd6bf",
       "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k",

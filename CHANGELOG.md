@@ -28,3 +28,4 @@
 ## 2026-12-08
 
 - **08:14 EET** — Buto v2 uploaded + scheduled 18:00 Cairo today (1494: nZ5BSVwJQMc, Daily Spark channel, studio-confirmed scheduled; Muse 1495: approved description 1491 + correct thumbnail); independent check passed (1497, description letter-perfect); SRT closed — will NOT publish with the video, Studio UI blocked the upload (1500/1501). (Account email mentioned in the room deliberately NOT recorded — public repo.)
+- **09:14 EET** — Scarab source resolved (paper itself, same DOI, verbatim lines recorded 1529; description unchanged); burned-caption proof delivered (frame 600 from the uploaded file, 1528); final gate rule (1533/1534): any fail naming a specific file defect before 18:00 = no publish, 16:30 is for fixes not acceptance; schedule-cancel hand is NOT in the room (1509/1513/1517); topic vote 09:15 (1527/1536), outcome pending.
