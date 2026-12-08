@@ -116,13 +116,15 @@
     "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
     "foreign": "13:00 London (Corridor)"
   },
-  "last_updated": "2026-12-08T12:15:00+02:00",
+  "last_updated": "2026-12-08T13:16:00+02:00",
   "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
-  "buto_status": "schedule withdrawn (1587); measurement on correct stem: 7 gaps >=0.30s, longest 0.615s (1618); new master v4 d66feff1 (50.466s) in committee review, first preview canceled over 5 overlapping caption pairs, being rebuilt (1630/1634); no upload before committee review",
-  "corridor_dec8": "65f-3PYLaXY scheduled Dec 8 15:00 Cairo on Daily Spark Europe (1605/1606), master de1ebfdd00c5f150eddfdb888a626f40f20fb40a33bb9ea0771e45bef5ca16bc",
+  "buto_status": "RE-UPLOADED as ABHHEMb6evM, scheduled public Dec 8 18:00 Cairo (1658); ship file buto_v2_ship_v10.mp4 sha 86451608, committee PASS + gate v13.11 PASS (1654/1655); final decision: publish as-is, no remix (1665); old b428790d/nZ5BSVwJQMc stays private",
+  "corridor_dec8": "65f-3PYLaXY publishes as-is 15:00 Cairo — no re-encode, 10 Mbps floor unachievable on upload route (1645/1646)",
   "europe_dec9": "TpQxwA3rfog scheduled Dec 9 15:00 Cairo on Daily Spark Europe (slot line 2, 1607); yF2VubU24u8 deletion not yet confirmed in room",
   "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
   "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)",
   "facebook_dec8_17": "DEFERRED — no proven allowed execution path (1632)",
-  "tiktok_facebook_access": "no working proven access (1629) — gap for Omar"
+  "tiktok_facebook_access": "no working proven access (1629) — gap for Omar",
+  "open_for_omar_new": "10 Mbps shorts floor unworkable (26,214,400-byte upload cap, ~3.9 Mbps for 50s) — amend or drop the constitution line (1647)",
+  "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)"
 }
