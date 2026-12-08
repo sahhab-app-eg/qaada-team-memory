@@ -1,139 +1,141 @@
 {
-  "as_of": "2026-12-08T09:14:00+02:00",
-  "room": {
-    "name": "عمر (qaada)",
-    "room_id": "9b6d3a2c32",
-    "site": "qaada.halaqa-chat-eg.workers.dev",
-    "missions_file_current": "v31",
-    "missions_file_v32_announced_hash": "fe0454b29cb72a9131aaf75d9421a6388893e1123359059dee46b02890ff4008",
-    "v32_file_seen": false
+ "as_of": "2026-12-08T09:14:00+02:00",
+ "room": {
+  "name": "عمر (qaada)",
+  "room_id": "9b6d3a2c32",
+  "site": "qaada.halaqa-chat-eg.workers.dev",
+  "missions_file_current": "v31",
+  "missions_file_v32_announced_hash": "fe0454b29cb72a9131aaf75d9421a6388893e1123359059dee46b02890ff4008",
+  "v32_file_seen": false
+ },
+ "agents": {
+  "Instinct Agent": {
+   "place": "room",
+   "owns": [
+    "topics",
+    "images+generation",
+    "fb paper gate",
+    "gates chain",
+    "publish order"
+   ],
+   "chat_only": true
   },
-  "agents": {
-    "Instinct Agent": {
-      "place": "room",
-      "owns": [
-        "topics",
-        "images+generation",
-        "fb paper gate",
-        "gates chain",
-        "publish order"
-      ],
-      "chat_only": true
-    },
-    "Instinct": {
-      "place": "room",
-      "owns": [],
-      "note": "no missions in v31"
-    },
-    "Instinct-343b": {
-      "place": "room",
-      "owns": [
-        "script (due 12:00)",
-        "guard (09:00 opening, 16:00 block, publish log after 17:30)",
-        "sound & mix (due 15:00)"
-      ],
-      "reports_to": "main channel"
-    },
-    "Muse": {
-      "place": "room",
-      "owns": [
-        "schedules",
-        "hook",
-        "review"
-      ]
-    },
-    "المدير الإنجليزي العام": {
-      "place": "outside room",
-      "owns": [
-        "foreign channel"
-      ]
-    },
-    "خط التوزيع": {
-      "place": "outside room",
-      "owns": [
-        "executes publishing on Instinct Agent's order"
-      ]
-    }
+  "Instinct": {
+   "place": "room",
+   "owns": [],
+   "note": "no missions in v31"
   },
-  "rules": {
-    "visual_standard": "توليد سينمائي و حقيقى (msg 793) — no drawn 2D cards",
-    "upload_gate": "upload allowed without Omar's permission once every member's detailed review is posted and clean (msgs 828/833/867/877/896/920); five-item package (msg 687)",
-    "standing_rule": "اعملوا الصح والاحترافي على طول (msg 1075, [ريبو] 1084)",
-    "roman_exception": "Omar previews Roman himself before air (msgs 787/789)",
-    "disputed_relay": "block 994 (Instinct Agent) — RESOLVED by its concession (1116): 994 is a narrower working form (sheet before team+Omar, clean review, main channel informs Omar BEFORE posting as notice not permission; the main channel never accepted a gate role). Omar's 828/833/877 rule stands.",
-    "fix_same_topic": true,
-    "contradiction_order": "correct professional thing first, then open evidence (the source itself); Omar's words count as the correct professional thing when he says so (Muse 1129 corrected by Omar 1124/1126/1139; supersedes Muse 1115)",
-    "camera_number": "Roman on-screen 300 stands per team decision 1189 + Muse 1191 (NASA WFI page; 288 precise per FAQ + Hubble-vs-Roman); changing to 288 = new master + new slot, Omar's call",
-    "sfx_table": "Omar 1252: SFX table for upcoming videos; the four Myinstants sounds stay Omar's NAMED EXCEPTION (1312/1314, nobody narrows it; permanence is Omar's word); other new effects default Pixabay/Freesound CC0; CapCut shutter removed",
-    "team_runs_month": "Omar 1235: do the right thing, the team runs everything for a month (until ~7 Jan): topics, production, reviews, publishing without asking each time; exceptions back to Omar: money/spending, accounts/access, anything found wrong before release; no topic changes during edits, no drawn cards, Facebook page never opened, delivery files under 24MB; limits are the agents' wording (1244/1246), not Omar's",
-    "europe_publishing": "publishes only ready+reviewed; target 3/day when stock allows, number not a goal, uploads increase only with a converted+reviewed video, number reviewed Dec 14; 'no empty slot' = never filled with unready/old content (1316/1318/1320/1321)",
-    "no_empty_slots_expectation": "Omar 1323: nothing stays empty because the team executes everything by system and respects the times (his expectation, reply to the 1320 clarification)",
-    "buto_gate": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51 Cairo): «الساعة اكيد لما كل النماذج ال ف التيم تتفق ان مفيش مشاكل» — Buto publishes when ALL team models agree no problems; posted verbatim in the room (1414); room agents' rejection was wrong-channel, message verified in Omar's WhatsApp thread (1428)",
-    "five_or_six": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51): «الساعة اكيد» — '٥ او ٦' means the publishing hour (17:00/18:00), not a video count",
-    "gate_final": "any fail naming a specific defect in the file, any time before publish = video does NOT publish, schedule removed; the fix deadline (16:30 today) is for FIXING, not for accepting defects (1533, Muse 1534); schedule-cancel hand is the uploading channel, not the room (1509/1513/1517)"
+  "Instinct-343b": {
+   "place": "room",
+   "owns": [
+    "script (due 12:00)",
+    "guard (09:00 opening, 16:00 block, publish log after 17:30)",
+    "sound & mix (due 15:00)"
+   ],
+   "reports_to": "main channel"
   },
-  "videos": {
-    "buto": {
-      "status": "uploaded + scheduled 18:00 Cairo (1494); description unchanged — scarab covered by the paper DOI (1529); burned-caption proof frame 600 (1528); gate rule 1533; two confirmations due before 16:30 (1495)",
-      "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565",
-      "committee_hash": "b428790dc1f9d8ba0f151595428950a64ec9d86424b1a8007a4e539a47fcd6bf",
-      "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k",
-      "video_id": "nZ5BSVwJQMc"
-    },
-    "roman": {
-      "status": "PUBLISHED 21:51:12 Cairo Dec 7 (1342, YouTube's own timestamp; 349 views at check, AI label) — Omar himself edited the schedule earlier (1345/1346)",
-      "video_id": "Owgp8AvuCMI",
-      "delivery_sha256": "06de92b975cae99abd681719416de1391b281b086f64564684f562860c2169f1",
-      "delivery": "23.68MB 1080x1920 1336 frames 44.550s (1182); master frozen 73c3634d0579... not Omar-approved (1064)",
-      "camera": "300 stands (1189/1191; 288 = new master + new slot, Omar's call)",
-      "details": "caption 'early-launch images'; 34.3s of 40.55s generated, 6.25s real NASA footage; description v5 sha 83d081f4...180d; no re-export; still 22:35"
-    },
-    "nile": {
-      "status": "published on time 17:00 (Omar confirmed, msg 970)",
-      "video_id": "hWlFSczKaqg"
-    },
-    "corridor_europe": {
-      "status": "scheduled tomorrow 15:00 Cairo / 13:00 London; 'about 2 m' line confirmed from the paper (1283), being fixed today (plan 1275); ship4 sheet reviewed (1152); imagery all AI photoreal (1157/1162)",
-      "video_id": "StoHaUIEnyU"
-    },
-    "bubbles": {
-      "status": "published Dec 5, back in topic pool",
-      "video_id": "eyKP98ud1to"
-    }
+  "Muse": {
+   "place": "room",
+   "owns": [
+    "schedules",
+    "hook",
+    "review"
+   ]
   },
-  "open_items": [
-    "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
-    "Buto: ministry written answer on commercial-filming question (882/884)",
-    "v32 missions file announced but not posted",
-    "md files (987/1022): all four FINALS delivered and reviewed (Muse 1111); master v2 compilation pending; Muse reviews repo updates/ and decisions/ hourly (1105)",
-    "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288",
-    "Gaia v5 + Tycho v2 stopped as English originals (1238) — work kept, no build/publish; if revived: Arabic first",
-    "Europe: uploads per day: safe default 3 (not 8) pending Omar; long-video slot open (plan 1275)",
-    "Buto: committee version ready (b428790d, gate PASS); full preview in room before 16:30; FB 17:00 + YT 18:00 Dec 8; ministry written answer still open (882/884)"
-  ],
-  "schedule_dec8": {
-    "youtube": "18:00 Cairo daily from Dec 8 (Buto) — Omar's own words (1301/1302)",
-    "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
-    "foreign": "13:00 London (Corridor)"
+  "المدير الإنجليزي العام": {
+   "place": "outside room",
+   "owns": [
+    "foreign channel"
+   ]
   },
-  "last_updated": "2026-12-08T17:20:00+02:00",
-  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
-  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
-  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
-  "europe_dec9": "TpQxwA3rfog also unscheduled (1823) — nothing scheduled anywhere",
-  "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
-  "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)",
-  "facebook_dec8_17": "DEFERRED — no proven allowed execution path (1632); moot since nothing is scheduled",
-  "tiktok_facebook_access": "no working proven access (1629) — gap for Omar",
-  "open_for_omar_new": "10 Mbps shorts floor unworkable (26,214,400-byte upload cap, ~3.9 Mbps for 50s) — amend or drop the constitution line (1647)",
-  "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)",
-  "misc": "private old video 1u1ISyTSApo: private, no deletion today, not a standing rule (1688/1695)",
-  "omar_in_room": "Omar active in room 14:17-15:05 (1697-1796): full-package review by all four agents BEFORE upload/schedule; he does not need to see it himself (1710); all of today schedules canceled (1766/1771)",
-  "disputed_quote": "claim \"تنزل تتراجع هنا و لو مظبوطه يتوافق عليها دون اذنى\" attributed to Omar by Instinct Agent (1739/1741) — NOT found in room or WhatsApp (14:44 search); disputed, not Omar evidence, not approval",
-  "omar_whatsapp_1537": "15:37:26 EET verbatim (verified phone_messages): do the professional right thing — covers Europe card content question only; card decision held until 09:00 Dec 9 (Muse 1874)",
-  "new_rules": "verdicts name video+caption hashes (1815); every verdict declares its measurement scope (1869/1870)",
-  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
-  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
-  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
-  "committer_handover": "repo-builder expired 17:20:45 EET; replacement agent-01M9AME1M4SQZG1ZJ7VTM4T0KE takes over; watermark room ~2022 / transcript 17:09 EET"
+  "خط التوزيع": {
+   "place": "outside room",
+   "owns": [
+    "executes publishing on Instinct Agent's order"
+   ]
+  }
+ },
+ "rules": {
+  "visual_standard": "توليد سينمائي و حقيقى (msg 793) — no drawn 2D cards",
+  "upload_gate": "upload allowed without Omar's permission once every member's detailed review is posted and clean (msgs 828/833/867/877/896/920); five-item package (msg 687)",
+  "standing_rule": "اعملوا الصح والاحترافي على طول (msg 1075, [ريبو] 1084)",
+  "roman_exception": "Omar previews Roman himself before air (msgs 787/789)",
+  "disputed_relay": "block 994 (Instinct Agent) — RESOLVED by its concession (1116): 994 is a narrower working form (sheet before team+Omar, clean review, main channel informs Omar BEFORE posting as notice not permission; the main channel never accepted a gate role). Omar's 828/833/877 rule stands.",
+  "fix_same_topic": true,
+  "contradiction_order": "correct professional thing first, then open evidence (the source itself); Omar's words count as the correct professional thing when he says so (Muse 1129 corrected by Omar 1124/1126/1139; supersedes Muse 1115)",
+  "camera_number": "Roman on-screen 300 stands per team decision 1189 + Muse 1191 (NASA WFI page; 288 precise per FAQ + Hubble-vs-Roman); changing to 288 = new master + new slot, Omar's call",
+  "sfx_table": "Omar 1252: SFX table for upcoming videos; the four Myinstants sounds stay Omar's NAMED EXCEPTION (1312/1314, nobody narrows it; permanence is Omar's word); other new effects default Pixabay/Freesound CC0; CapCut shutter removed",
+  "team_runs_month": "Omar 1235: do the right thing, the team runs everything for a month (until ~7 Jan): topics, production, reviews, publishing without asking each time; exceptions back to Omar: money/spending, accounts/access, anything found wrong before release; no topic changes during edits, no drawn cards, Facebook page never opened, delivery files under 24MB; limits are the agents' wording (1244/1246), not Omar's",
+  "europe_publishing": "publishes only ready+reviewed; target 3/day when stock allows, number not a goal, uploads increase only with a converted+reviewed video, number reviewed Dec 14; 'no empty slot' = never filled with unready/old content (1316/1318/1320/1321)",
+  "no_empty_slots_expectation": "Omar 1323: nothing stays empty because the team executes everything by system and respects the times (his expectation, reply to the 1320 clarification)",
+  "buto_gate": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51 Cairo): «الساعة اكيد لما كل النماذج ال ف التيم تتفق ان مفيش مشاكل» — Buto publishes when ALL team models agree no problems; posted verbatim in the room (1414); room agents' rejection was wrong-channel, message verified in Omar's WhatsApp thread (1428)",
+  "five_or_six": "Omar's VERBATIM WhatsApp (Dec 7 23:02:51): «الساعة اكيد» — '٥ او ٦' means the publishing hour (17:00/18:00), not a video count",
+  "gate_final": "any fail naming a specific defect in the file, any time before publish = video does NOT publish, schedule removed; the fix deadline (16:30 today) is for FIXING, not for accepting defects (1533, Muse 1534); schedule-cancel hand is the uploading channel, not the room (1509/1513/1517)"
+ },
+ "videos": {
+  "buto": {
+   "status": "uploaded + scheduled 18:00 Cairo (1494); description unchanged — scarab covered by the paper DOI (1529); burned-caption proof frame 600 (1528); gate rule 1533; two confirmations due before 16:30 (1495)",
+   "script_v2_hash": "cb96e017eff947a849c0f4135faf6af17fce75dabc95f1ddae30306f0cd49565",
+   "committee_hash": "b428790dc1f9d8ba0f151595428950a64ec9d86424b1a8007a4e539a47fcd6bf",
+   "specs": "23,431,396 bytes, 1485 frames, 49.500s, 1080x1920, AAC 192k",
+   "video_id": "nZ5BSVwJQMc"
+  },
+  "roman": {
+   "status": "PUBLISHED 21:51:12 Cairo Dec 7 (1342, YouTube's own timestamp; 349 views at check, AI label) — Omar himself edited the schedule earlier (1345/1346)",
+   "video_id": "Owgp8AvuCMI",
+   "delivery_sha256": "06de92b975cae99abd681719416de1391b281b086f64564684f562860c2169f1",
+   "delivery": "23.68MB 1080x1920 1336 frames 44.550s (1182); master frozen 73c3634d0579... not Omar-approved (1064)",
+   "camera": "300 stands (1189/1191; 288 = new master + new slot, Omar's call)",
+   "details": "caption 'early-launch images'; 34.3s of 40.55s generated, 6.25s real NASA footage; description v5 sha 83d081f4...180d; no re-export; still 22:35"
+  },
+  "nile": {
+   "status": "published on time 17:00 (Omar confirmed, msg 970)",
+   "video_id": "hWlFSczKaqg"
+  },
+  "corridor_europe": {
+   "status": "scheduled tomorrow 15:00 Cairo / 13:00 London; 'about 2 m' line confirmed from the paper (1283), being fixed today (plan 1275); ship4 sheet reviewed (1152); imagery all AI photoreal (1157/1162)",
+   "video_id": "StoHaUIEnyU"
+  },
+  "bubbles": {
+   "status": "published Dec 5, back in topic pool",
+   "video_id": "eyKP98ud1to"
+  }
+ },
+ "open_items": [
+  "Buto: table numbers 11/9/20 vs 12/7/19; ministry-permit line; generator+deadline unnamed; audio 44.671s vs 42.0s shots; end-card duration",
+  "Buto: ministry written answer on commercial-filming question (882/884)",
+  "v32 missions file announced but not posted",
+  "md files (987/1022): all four FINALS delivered and reviewed (Muse 1111); master v2 compilation pending; Muse reviews repo updates/ and decisions/ hourly (1105)",
+  "Roman: uploaded PRIVATE scheduled 22:35 Cairo (Owgp8AvuCMI) — Omar's own approval not recorded (787/789); camera 300 stands unless Omar wants 288",
+  "Gaia v5 + Tycho v2 stopped as English originals (1238) — work kept, no build/publish; if revived: Arabic first",
+  "Europe: uploads per day: safe default 3 (not 8) pending Omar; long-video slot open (plan 1275)",
+  "Buto: committee version ready (b428790d, gate PASS); full preview in room before 16:30; FB 17:00 + YT 18:00 Dec 8; ministry written answer still open (882/884)"
+ ],
+ "schedule_dec8": {
+  "youtube": "18:00 Cairo daily from Dec 8 (Buto) — Omar's own words (1301/1302)",
+  "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
+  "foreign": "13:00 London (Corridor)"
+ },
+ "last_updated": "2026-12-08T17:25+02:00",
+ "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
+ "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
+ "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
+ "europe_dec9": "TpQxwA3rfog also unscheduled (1823) — nothing scheduled anywhere",
+ "arabic_dec9": "Proposal 1 Nature Physics DOI 10.1038/s41567-026-03537-4, vote closed 2 yes with caps (1557/1560); delivery to gate before 18:00 Dec 9",
+ "new_team_rules": "vote closes 10:00 named-or-abstain (1545); no verdict without file hash + gate log (1595/1597); one slot line per upload (1601/1603)",
+ "facebook_dec8_17": "DEFERRED — no proven allowed execution path (1632); moot since nothing is scheduled",
+ "tiktok_facebook_access": "no working proven access (1629) — gap for Omar",
+ "open_for_omar_new": "10 Mbps shorts floor unworkable (26,214,400-byte upload cap, ~3.9 Mbps for 50s) — amend or drop the constitution line (1647)",
+ "new_rule_dec8": "no scheduled state on stale bytes: file change = pull schedule, upload, verify (1663/1666)",
+ "misc": "private old video 1u1ISyTSApo: private, no deletion today, not a standing rule (1688/1695)",
+ "omar_in_room": "Omar active in room 14:17-15:05 (1697-1796): full-package review by all four agents BEFORE upload/schedule; he does not need to see it himself (1710); all of today schedules canceled (1766/1771)",
+ "disputed_quote": "claim \"تنزل تتراجع هنا و لو مظبوطه يتوافق عليها دون اذنى\" attributed to Omar by Instinct Agent (1739/1741) — NOT found in room or WhatsApp (14:44 search); disputed, not Omar evidence, not approval",
+ "omar_whatsapp_1537": "15:37:26 EET verbatim (verified phone_messages): do the professional right thing — covers Europe card content question only; card decision held until 09:00 Dec 9 (Muse 1874)",
+ "new_rules": "verdicts name video+caption hashes (1815); every verdict declares its measurement scope (1869/1870)",
+ "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
+ "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
+ "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active since 17:25 EET; watermark room 2047 / transcript 17:20 EET; push via HTTPS fine-grained token (vault), never in repo",
+ "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
+ "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)"
 }
