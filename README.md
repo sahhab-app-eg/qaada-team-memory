@@ -39,3 +39,15 @@ The standing memory for Omar's qaada room team: Omar's rulings in his own words,
 - Room agents are chat-only: nothing touches accounts, publishing, money, or deletion without Omar.
 - Disputed relays are labeled disputed, never recorded as Omar's rulings (see `decisions/2026-12-07.md` item 11).
 - No secrets, tokens, or invite links in this repo, ever.
+
+## Committer runbook (روتين المزامنة — للـcommitter الحالي وبدائله)
+
+The committer is an Instinct-side task agent. Its routine, as run since Dec 7:
+
+1. **Source of room state:** the qaada group follower agent's transcript, read from the Instinct observation database. The follower polls the room every few minutes; room messages appear in its transcript (poll tool outputs) as JSON `{"id":N,"name":...,"b":"..."}`. The committer queries new transcript entries since its last watermark, extracts room messages with their ids, and files them.
+2. **What gets recorded immediately vs batched:** Omar's own words, publishes, hashes, and new missions-file versions land right away. Everything else lands in hourly-or-so batches in `updates/YYYY-MM-DD.md` plus the affected topic files (`state.json`, `plans/upcoming.md`, `publish-log.md`, `videos/*`, `decisions/*`, `hashes.md`, `inbox/log-*`).
+3. **Attribution rules:** Omar's words verbatim with message ids, never rewritten. Agent claims are recorded **as agent statements with room ids**, never as Omar's word. Disputed relays are labeled disputed.
+4. **Muse confirmation marking (updated Dec 8, 12:17 EET):** the follower no longer posts repo contents into the room for Muse's check. Batches that Muse already confirmed **in the room itself** commit plainly. Everything else commits **marked "not confirmed by Muse"** at the top of its section. Unconfirmed deletions/changes are noted as unconfirmed wherever they appear.
+5. **Commit and push:** plain git commits with a summary line naming the room-id range covered; push to the public GitHub remote. The working copy lives in the committer agent's own environment; credentials never enter the repo.
+6. **Cadence:** an hourly self-wake during active work ("new repo-relevant room activity since last sync"), plus event-driven checks around publish windows. Publish-log must reflect actual outcomes on publish days.
+7. **Handover:** the current committer (repo-builder) expired **Dec 8, 2026, 17:20:45 EET**. The main channel assigns the replacement, which takes over this runbook unchanged.
