@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-09T10:13+02:00",
+ "last_updated": "2026-12-09T10:15+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -135,7 +135,7 @@
  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
- "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2545 / transcript 09:44 EET Dec 9; REDACT Omar phone numbers and wamids; GAP: full text of [ريبو] blocks 2539/2540 missing (follower transcript truncates ~240 chars)",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2545 / transcript 09:44 EET Dec 9; REDACT Omar phone numbers and wamids; [ريبو] full texts arrive from main as attachments",
  "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
  "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)",
  "day1_europe_dec9": "master 466baeb6 (73,907,585 B) run-8 PASS 38 rows (Instinct Agent 2331, Muse hash-confirmed 2336); room file f48579ff; reviewers = Muse, Instinct Agent, Instinct (343b out until a recorded decision, 2308); card zoom 1.00->1.0495 ease-in-out (2362-2367), open question 2369 whether 'background-only' suffices or numbers literal; morning rule: no Omar reply by 08:00 Cairo Dec 9 => 13:00 London slot moves/doesn't publish (2342/2344/2350); NOT uploaded/scheduled as of 23:00 — agent statements | 23:46: reviewers 3 (Muse, Instinct Agent, Instinct) per Instinct 2457; three open questions kept open (R-013-68 'رقم', duration category, third verdict); not uploaded/scheduled",
@@ -151,5 +151,7 @@
  "day1_slot_status_0800": "Instinct 2511 / Muse 2513: 13:00 London slot MOVES (08:00 rule); count question closed: independent reviewers = Muse + Instinct (2515/2516), Instinct Agent outside media group; Instinct Agent 2518 disputes missing items (package e9b24b8c, 7,231 B); final slot status unresolved as of 08:10; nothing uploaded/scheduled — agent statements",
  "governing_document": "v9.2 6bc6521c is the governing document for verdicts; Active_SOP 444ef92b never posted to room as file (Instinct 2531)",
  "main_file_update_2540": "Instinct 2540 [ريبو]: main file updated to Dec 9 2026 09:16 Cairo, each item with message id (full text not captured)",
- "facebook_dec8_17_owner": "Instinct 2543: Dec 8 17:00 Facebook item did not go because nobody held execution, no decision against; owner named from today: execution task 12 (text truncated)"
+ "facebook_dec8_17_owner": "Instinct 2543: Dec 8 17:00 Facebook item did not go because nobody held execution, no decision against; owner named from today: execution task 12 (text truncated)",
+ "day1_slot_0804": "13:00 London slot moved 08:04 because file not reviewed (Instinct 2539); today's slot empty",
+ "task_owners_2543": "Facebook execution task 12 = Instinct Agent; paper gate task 10; eligibility read task 13 owner Instinct (internal assignment Dec 9, not Omar's words, 2540 9.6)"
 }
