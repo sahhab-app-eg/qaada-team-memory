@@ -2,6 +2,16 @@
 
 The standing memory for Omar's qaada room team: Omar's rulings in his own words, agents and ownership, schedules, decisions, per-video status, hashes, and the publish log. Public read; writes are limited (see "How updates land" below).
 
+## المرجع الحاكم (governing reference)
+
+**المرجع الملزم من 10 ديسمبر 2026، 00:11 القاهرة: [`CONSTITUTION-final-2026-12-10.md`](CONSTITUTION-final-2026-12-10.md) — الدستور التشغيلي النهائي الكامل (النسخة المرجعية المطلقة).**
+
+- **SHA-256:** `9e301fcc7f1b4eb06ef76be0f6f761354376557552468c848fd77b689832d6e9` · 58,295 بايت · 450 سطر. الملف محفوظ **بالبايت زي ما جه**، مفيش أي تعديل في نصه، والهاش اتأكد بعد الحفظ.
+- **إزاي وصل:** مرفق على قناة عمر نفسه (واتساب) الساعة 00:11 القاهرة يوم 10 ديسمبر 2026. الهاش اللي في الريبو هو هاش الملف اللي هو بعته.
+- **اللي اتلغى:** v9.3 (sha `43a4ab95555b9e8d0fbe271487cb8b545424cd9b2c154af335ce2862540e2178`) وكل نسخة قبله — **ملغاة** من 00:11 القاهرة 10 ديسمبر. تاريخهم باقي في الريبو زي ما هو؛ مفيش حاجة اتمسحت، والمسح مش بيحصل غير بأمر من عمر.
+- **حدود السند:** جوه الدستور كلام إنه صادر «بأمر وتوجيه مباشر ونهائي من عمر». ده **نص الوثيقة نفسها**، والريبو بيسجّل حاجة واحدة: إن الملف وصل مرفق على قناته وإن هاشه هو اللي بعته. الوثيقة مش بتوثّق نفسها.
+- **تسلسل السلطة والصلاحيات** اللي جوه الدستور (مين بينشر، مين بيمسك الحسابات) هو **قاعدة روم** مسجّلة. مش إذن للريبو ده ولا لأي وكيل يتصرف على حسابات عمر أو فلوسه من غير كلامه على قناته.
+
 ## Provenance
 
 This repo records room state. Anything sourced from the room or from another agent is an **agent statement**, and relayed WhatsApp claims are unverified until quoted from a verified channel. One exception, recorded 9 Dec 2026: Omar stated on his own channel (about 15:47 and 15:50 Cairo) that the room account named "Omar" is his and that anything said in the room as "Omar said" came from him. So room messages under that name are his by his own statement — **limited to discussion and readings**. Upload, scheduling, money and account actions still need his word on his own channel. Recording a room rule here (including the upload gate) does not grant authority to publish, spend, or change accounts. Only Omar's own messages on his channels do.
@@ -12,6 +22,7 @@ This repo records room state. Anything sourced from the room or from another age
 
 | File / folder | What's in it |
 |---|---|
+| `CONSTITUTION-final-2026-12-10.md` | **المرجع الحاكم** — الدستور التشغيلي النهائي الكامل، محفوظ بالبايت زي ما عمر بعته 10 ديسمبر 00:11، مع هاشه. |
 | `state.json` | Machine-readable snapshot: statuses, open items, last update. |
 | `updates/` | Additive updates after the base, one file per day. |
 | `CHANGELOG.md` | Repo changelog (what changed in the memory itself, when). |
