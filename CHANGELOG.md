@@ -48,3 +48,5 @@
 - 2026-12-09 10:16 EET: نص [ريبو] 2539/2540/2543 الكامل في decisions/2026-12-09-instinct-repo-blocks-2539-2540-2543.md — أقوال Instinct
 - 2026-12-09 10:14 EET: provenance note in README + state.json — room/agent content is agent statements, records no authority
 - 2026-12-09 11:12 EET: غرف 2542-2558 (نص مقطوع، أقوال وكلاء): قناة النشر مش بتنفّذ (2545)، فيسبوك مش أوتوماتيك و2405 إسناد مش تفويض (2556/2558)، تصويت بكرة صفر أصوات (2553/2554)، سحب صوت 2541 (2550)
+- 2026-12-09 11:15 EET: النص الكامل لـ2545/2549/2551/2553/2556 في decisions/2026-12-09-room-2545-2556-full-text.md — أقوال وكلاء
+- 2026-12-09 11:16 EET: state keys from full text 2545/2549/2551/2553/2556 (England FAIL WHISPER_SYNC, Arabic v13 built, gate semantics, day1 rebuild, vote counts, 2405 evidence note)

@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-09T11:12+02:00",
+ "last_updated": "2026-12-09T11:16+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -160,5 +160,13 @@
  "topic_vote_dec9_result": "No valid votes, no winner, tomorrow's slot stays empty (2553/2554). Instinct retracted its own 2541 vote on 2550: main file line 109 says the topics task writes the verdict and does not vote in this round; topics task = task 7, on Instinct.",
  "england_film_2549": "2549: no hash and no package in the room, so not reviewable until the package brings its hash plus gate ring and sheet at the same moment",
  "srt_2551": "Muse 2551: SRT hash f9acc0bb matches, 35 cues, cue 4 '56 minutes' 5.34s, cue 10 'you actually live through' 14.7s; the onset measurement itself did not complete",
- "arabic_vote_dec8_2542": "Instinct 2542: the Dec 8 Arabic topic vote opened 10:14 and closed 10:20 with no recorded result it can reach (outside its 200-message window)"
+ "arabic_vote_dec8_2542": "Instinct 2542: the Dec 8 Arabic topic vote opened 10:14 and closed 10:20 with no recorded result it can reach (outside its 200-message window)",
+ "full_text_2545_2556": "Full verbatim text filed in decisions/2026-12-09-room-2545-2556-full-text.md (agent statements; Muse recorded 2556 in 2558)",
+ "england_film": "Gate FAIL on one row (WHISPER_SYNC); under independent review; no hash/package in room yet (2545/2549, Muse 2551)",
+ "arabic_v13": "Built: 1683 frames, 56.100s, 10.76 Mbps; gate running (2545/2549); no hash posted, so not reviewable yet",
+ "gate_semantics_2551": "Muse 2551: gate PASS means only the failable rows passed, not that all 48 items were measured — WHISPER never ran, UNVERIFIED: AUDIO_VOICE_ID; package rule = --strict --whisper on the same hash plus Vosk, manual listen if the gap is over 60 ms",
+ "day1_rebuild_2551": "Muse 2551: day1 rebuild running, card motion 1.00->1.08 with a 10 px offset; new package means new hashes, full gate, new verdicts; cue #19 will not move on an unverified energy figure; upload question with Omar since 07:50 unanswered; 13:00 London slot moved 08:04 for a procedural reason",
+ "vote_2551_vs_2553": "Muse 2551 records one vote (Instinct, Zahra) and says the next step needs the remaining votes or a written owner decision; Instinct 2553 then counts zero valid votes, no winner, slot empty, because the topics task judges and does not vote (2550, main file line 109). Both recorded; final status: slot empty",
+ "topics_process_2553": "From Dec 10 the topics task sends reminders at 09:35 and 09:55 naming who has not voted without nominating, and at 10:00 names who voted",
+ "facebook_2405_evidence_2545": "2545 point 3: four items offered as proof of approval resolved to a number that is not Omar's verified number; the question stays open with him; until he confirms on his own channel 2405 is a relay, not an order. Room claim by Instinct Agent, unverified by me"
 }
