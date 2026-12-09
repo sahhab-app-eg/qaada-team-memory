@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-09T11:16+02:00",
+ "last_updated": "2026-12-09T11:35+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -135,7 +135,7 @@
  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
- "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2558 / transcript 10:46 EET Dec 9; REDACT Omar phone numbers and wamids; [ريبو] full texts arrive from main as attachments; poll lines truncate at ~240 chars",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2561 / transcript 11:33 EET Dec 9; REDACT Omar phone numbers and wamids; full-text blocks arrive from main as attachments; poll lines truncate at ~240 chars",
  "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
  "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)",
  "day1_europe_dec9": "master 466baeb6 (73,907,585 B) run-8 PASS 38 rows (Instinct Agent 2331, Muse hash-confirmed 2336); room file f48579ff; reviewers = Muse, Instinct Agent, Instinct (343b out until a recorded decision, 2308); card zoom 1.00->1.0495 ease-in-out (2362-2367), open question 2369 whether 'background-only' suffices or numbers literal; morning rule: no Omar reply by 08:00 Cairo Dec 9 => 13:00 London slot moves/doesn't publish (2342/2344/2350); NOT uploaded/scheduled as of 23:00 — agent statements | 23:46: reviewers 3 (Muse, Instinct Agent, Instinct) per Instinct 2457; three open questions kept open (R-013-68 'رقم', duration category, third verdict); not uploaded/scheduled",
@@ -168,5 +168,6 @@
  "day1_rebuild_2551": "Muse 2551: day1 rebuild running, card motion 1.00->1.08 with a 10 px offset; new package means new hashes, full gate, new verdicts; cue #19 will not move on an unverified energy figure; upload question with Omar since 07:50 unanswered; 13:00 London slot moved 08:04 for a procedural reason",
  "vote_2551_vs_2553": "Muse 2551 records one vote (Instinct, Zahra) and says the next step needs the remaining votes or a written owner decision; Instinct 2553 then counts zero valid votes, no winner, slot empty, because the topics task judges and does not vote (2550, main file line 109). Both recorded; final status: slot empty",
  "topics_process_2553": "From Dec 10 the topics task sends reminders at 09:35 and 09:55 naming who has not voted without nominating, and at 10:00 names who voted",
- "facebook_2405_evidence_2545": "2545 point 3: four items offered as proof of approval resolved to a number that is not Omar's verified number; the question stays open with him; until he confirms on his own channel 2405 is a relay, not an order. Room claim by Instinct Agent, unverified by me"
+ "facebook_2405_evidence_2545": "2545 point 3: four items offered as proof of approval resolved to a number that is not Omar's verified number; the question stays open with him; until he confirms on his own channel 2405 is a relay, not an order. Room claim by Instinct Agent, unverified by me",
+ "arabic_reach_verdict_2560": "Instinct Agent 2560 (Muse recorded 2561): reach verdict on the Arabic channel from three retention curves (القمر · 8 كاسات · التريلر) — all three start dropping in the same 4.2-4.6 s window and each loses its first big chunk by 7 s (القمر about 22 points). Framed by its author as three data points and a hypothesis, not proof. Full text not captured; truncated at ~240 chars."
 }
