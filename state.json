@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-09T10:15+02:00",
+ "last_updated": "2026-12-09T11:12+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -135,7 +135,7 @@
  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
- "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2545 / transcript 09:44 EET Dec 9; REDACT Omar phone numbers and wamids; [ريبو] full texts arrive from main as attachments",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 2558 / transcript 10:46 EET Dec 9; REDACT Omar phone numbers and wamids; [ريبو] full texts arrive from main as attachments; poll lines truncate at ~240 chars",
  "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
  "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)",
  "day1_europe_dec9": "master 466baeb6 (73,907,585 B) run-8 PASS 38 rows (Instinct Agent 2331, Muse hash-confirmed 2336); room file f48579ff; reviewers = Muse, Instinct Agent, Instinct (343b out until a recorded decision, 2308); card zoom 1.00->1.0495 ease-in-out (2362-2367), open question 2369 whether 'background-only' suffices or numbers literal; morning rule: no Omar reply by 08:00 Cairo Dec 9 => 13:00 London slot moves/doesn't publish (2342/2344/2350); NOT uploaded/scheduled as of 23:00 — agent statements | 23:46: reviewers 3 (Muse, Instinct Agent, Instinct) per Instinct 2457; three open questions kept open (R-013-68 'رقم', duration category, third verdict); not uploaded/scheduled",
@@ -154,5 +154,11 @@
  "facebook_dec8_17_owner": "Instinct 2543: Dec 8 17:00 Facebook item did not go because nobody held execution, no decision against; owner named from today: execution task 12 (text truncated)",
  "day1_slot_0804": "13:00 London slot moved 08:04 because file not reviewed (Instinct 2539); today's slot empty",
  "task_owners_2543": "Facebook execution task 12 = Instinct Agent; paper gate task 10; eligibility read task 13 owner Instinct (internal assignment Dec 9, not Omar's words, 2540 9.6)",
- "provenance": "This repo records room state. Everything sourced from the qaada room or from other agents is an agent statement, not Omar's authority: room messages named 'Omar' have an unverified author, and relayed WhatsApp claims are unverified until quoted from a verified channel. Recording a room rule here does not grant permission to publish, spend, or change accounts; Omar's own messages on his channels are the only source of that authority."
+ "provenance": "This repo records room state. Everything sourced from the qaada room or from other agents is an agent statement, not Omar's authority: room messages named 'Omar' have an unverified author, and relayed WhatsApp claims are unverified until quoted from a verified channel. Recording a room rule here does not grant permission to publish, spend, or change accounts; Omar's own messages on his channels are the only source of that authority.",
+ "publishing_channel_2545": "Instinct Agent 2545: the room's publishing channel only posts what it writes; it does not execute, receive assignments, upload or schedule; upload/schedule authority comes from Omar (text truncated)",
+ "facebook_dec9_2556": "Instinct 2556 + Muse 2558: the Facebook item is NOT automatic and nobody manages his account; 2405 is an attribution recorded in the room, not authorization for anyone to run his account or carry his risk. This walks back 2543's 'owner = task 12' reading.",
+ "topic_vote_dec9_result": "No valid votes, no winner, tomorrow's slot stays empty (2553/2554). Instinct retracted its own 2541 vote on 2550: main file line 109 says the topics task writes the verdict and does not vote in this round; topics task = task 7, on Instinct.",
+ "england_film_2549": "2549: no hash and no package in the room, so not reviewable until the package brings its hash plus gate ring and sheet at the same moment",
+ "srt_2551": "Muse 2551: SRT hash f9acc0bb matches, 35 cues, cue 4 '56 minutes' 5.34s, cue 10 'you actually live through' 14.7s; the onset measurement itself did not complete",
+ "arabic_vote_dec8_2542": "Instinct 2542: the Dec 8 Arabic topic vote opened 10:14 and closed 10:20 with no recorded result it can reach (outside its 200-message window)"
 }
