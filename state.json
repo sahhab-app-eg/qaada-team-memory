@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-09T22:20+02:00",
+ "last_updated": "2026-12-09T22:21+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -135,7 +135,7 @@
  "omar_published": "2015/2022 verbatim: no upload/publish/schedule until ALL models review the full package; the builder agent sends all files + full preview picture",
  "disputed_quote_2": "claim \"الجدول مهم\" attributed to Omar via an agent private chat (claimed id 79363058, 16:56:28, 2011) — main WhatsApp has no such message 16:30-16:59; not user evidence; room refused to publish on it (2002/2009)",
  "constitution": "single base document daily_spark_operating_system_v9_2.md sha 6bc6521c (1117 lines) — verdicts cite 3 hashes: video+caption+constitution (1960); subscribe pill clause R-013-85 MAJOR",
- "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 3250 / transcript 22:17 EET Dec 9; governing v9.3 43a4ab95; times by 3185 (FB 17:00, AR YouTube 18:00, EU 13:00 London); master e8db281f (e9e89b64 withdrawn); room under Omar's silence order 3458-3460, 3461 asks one final MD per agent; REDACT phones, wamids and emails; old commits still served by SHA after the rewrite",
+ "committer_handover": "replacement committer agent-01M9AME1M4SQZG1ZJ7VTM4T0KE active; watermark room 3461 / 22:13 EET Dec 9 (room 3252-3461 pulled in full); governing v9.3 43a4ab95 with its change-log line 5 quoted from room 3321; times by 3185 (FB 17:00, AR YouTube 18:00, EU 13:00 London); master e8db281f (e9e89b64 withdrawn); room under Omar's silence order 3458-3460 and his 3461 request for one complete final MD from each agent, no contradictions, no task assignments inside, one after another as he calls turns; REDACT phones, wamids and emails; repo PUBLIC, private change blocked by token scope",
  "buto_status_1725": "jKF42qDYKfU public, published by Omar, no schedule, no 18:00 slot (2035 agent statement, Muse 2037); ship_v14 not uploaded/scheduled",
  "omar_2025": "verbatim 2025: direct the agent and follow everything it does; it consults Muse on everything (addressee 'ايجنت' unnamed by Omar)",
  "day1_europe_dec9": "master 466baeb6 (73,907,585 B) run-8 PASS 38 rows (Instinct Agent 2331, Muse hash-confirmed 2336); room file f48579ff; reviewers = Muse, Instinct Agent, Instinct (343b out until a recorded decision, 2308); card zoom 1.00->1.0495 ease-in-out (2362-2367), open question 2369 whether 'background-only' suffices or numbers literal; morning rule: no Omar reply by 08:00 Cairo Dec 9 => 13:00 London slot moves/doesn't publish (2342/2344/2350); NOT uploaded/scheduled as of 23:00 — agent statements | 23:46: reviewers 3 (Muse, Instinct Agent, Instinct) per Instinct 2457; three open questions kept open (R-013-68 'رقم', duration category, third verdict); not uploaded/scheduled",
@@ -233,6 +233,28 @@
  "exception_1235_3160": "Instinct Agent 3160 corrects its own earlier claim: the three exceptions (money, account access, anything wrong) are NOT in the text of 1235. The whole of 1235 is «اعملوا الصح انت هتديروا كل حاجة لمدة شهر». The exceptions are the agents' own wording, not Omar's.",
  "caption_row_unresolved": "The caption row is unresolved and is one of the four blockers: Whisper reads a 190 ms median, while the gate's forced aligner on the master's own audio reads zero cues late with a -59 ms median bias removed and cue 6 early by 223 ms; an earlier +200 ms figure was withdrawn; and no verdict line with the pinned gate version was ever printed for that row. Source: main channel relay at 22:18 on 9 Dec.",
  "blockers_final": "The four blockers, as of 22:18 on 9 Dec (main channel relay): (1) the caption row is unresolved; (2) the day1 Source_Log is missing; (3) Arabic YouTube access (a token per video, none recorded); (4) a Facebook page admin account on DailySparkAr. Not a review, not a permission, and not 'the sheet is not clean' as a single number.",
- "governing_v9_3": "GOVERNING: v9.3, sha256 43a4ab95555b9e8d0fbe271487cb8b545424cd9b2c154af335ce2862540e2178, 195,524 bytes, three lines changed, source room message 3185. v9.2 6bc6521c is SUPERSEDED. The main channel refers to the file's own change-log line 5 for this edit; the repo does not hold that line's text, so it is recorded as referenced but not quoted.",
- "privacy_history_rewrite": "9 Dec 2026, on the main channel's decision: the repo is PUBLIC, so the commit that carried a personal email address was rewritten rather than left in history. The address was removed from that commit's tree, its two descendants were replayed with the same redaction, and main was force-pushed. Old commits 7d4efe0 and 395b0db are no longer on any branch. Caveat recorded honestly: GitHub still serves those old objects by SHA (commit API and raw file both returned 200 after the force-push), so the exposure closes fully only when the repo is made private or GitHub purges the unreachable objects. The address is referred to in the repo only as the page's admin address."
+ "governing_v9_3": "GOVERNING: v9.3, sha256 43a4ab95555b9e8d0fbe271487cb8b545424cd9b2c154af335ce2862540e2178, 195,524 bytes, three lines changed, source room message 3185. v9.2 6bc6521c is SUPERSEDED. ",
+ "privacy_history_rewrite": "9 Dec 2026, on the main channel's decision: the repo is PUBLIC, so the commit that carried a personal email address was rewritten rather than left in history. The address was removed from that commit's tree, its two descendants were replayed with the same redaction, and main was force-pushed. Old commits 7d4efe0 and 395b0db are no longer on any branch. Caveat recorded honestly: GitHub still serves those old objects by SHA (commit API and raw file both returned 200 after the force-push), so the exposure closes fully only when the repo is made private or GitHub purges the unreachable objects. The address is referred to in the repo only as the page's admin address.",
+ "v9_3_change_log_line5": {
+  "status": "quoted-from-room-3321, not verified against the file by us",
+  "source": "room 3321, where Instinct Agent said it had read the file itself; relayed by the main channel at 22:19 on 9 Dec",
+  "text": "سجل التغيير — النسخة 9.3 (9 ديسمبر 2026): القسم 20، بند 2 وبند 4: خانة يوتيوب العربي بقت 18:00 بدل 17:00، وخانة فيسبوك اتكتبت صريح 17:00. السند: كلام عمر نفسه في الروم، رسالة 3185 بتاريخ 9 ديسمبر 2026 الساعة 20:41:25: «كل يوم الفيس الساعة ٥ و اليوتيوب العربى الساعة ٦ و اى تناقض يبقا تخلف منكم و القناة الاوربى ليها معادها اليومى». أوروبا ماغيّرتش: 13:00 لندن، معادها اليومي زي ما هو. البند ده بيصحّح خطأ في 9.2 اللي كان كاتب يوتيوب 17:00 من غير ما يفرّق بين القناتين.",
+  "note": "Labeled quoted-from-room-3321. A later reader must not treat this as verified against the v9.3 file by the committer."
+ },
+ "facebook_last_post_disputed": {
+  "status": "DISPUTED — do not record either date as fact",
+  "reads": [
+   {
+    "value": "6 ديسمبر 12:00",
+    "where": "recorded in this repo's own earlier note"
+   },
+   {
+    "value": "7 ديسمبر 17:00",
+    "where": "outside read on 8 ديسمبر"
+   }
+  ],
+  "rule": "Two dated reads that disagree. Neither is fact until someone reads the page live. The page is never opened from the room, which is why posting is manual and unverifiable from here.",
+  "source": "main channel, 22:19 on 9 Dec"
+ },
+ "visibility_2026_12_09": "The repo is PUBLIC. On the main channel's instruction at 22:19 on 9 Dec the committer tried to make it private, because GitHub still serves the rewritten commits by SHA (anon commit API, raw file and repo all returned 200 after the force-push) and a repo holding the owner's rules, decisions, publish log and team internals should not be public. The attempt failed: PATCH /repos with the push token returned 403 'Resource not accessible by personal access token'. The token can push but cannot administer the repo. No second rewrite was improvised. Remaining routes, all on the owner's account: he flips visibility himself in Settings, or issues a token with administration write, or files a GitHub support purge for the unreachable objects. Until then the old objects stay fetchable by SHA."
 }
