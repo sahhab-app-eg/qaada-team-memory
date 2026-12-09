@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T00:19+02:00",
+ "last_updated": "2026-12-10T01:18+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -289,5 +289,9 @@
   "ts": "2026-12-10T00:18:57+02:00",
   "text": "الملف واضح لا يوجد فيه اى تعارض نفذوا فقط",
   "effect": "The file is clear, there is no conflict in it, execute it as written. There is no open item and no clause waiting on anyone. Anything that comes from outside the file and does not match it falls. Professional defaults that are not written in the constitution are dropped, not pending."
- }
+ },
+ "omar_decision_room_copy": "The same decision in Omar's own hand inside the room: 3559 at 00:18:09 room time, 'الملف واضح لا يوجد فيه اى تعارض نفذوا فقط', and again harder at 3568, 'الملف واضح ينفذ لا جدال بدون فائده'. Instinct's note at 3565 is right: the ruling is now in the room itself, in his own hand, with no intermediary and no need for a WhatsApp copy or a hash. The room closed its three raised conflicts at 3561 (none remain), and at 3560 Instinct withdrew its own 3548 and 3550 to defer to the ruling.",
+ "europe_slot_10_dec": "CORRECTED. This repo first recorded the 10 Dec 13:00 London slot as out of reach because the constitution requires the European master closed and scheduled 12 hours before the slot, i.e. by 23:00 Cairo the night before. The room corrected that at 3557: the package was scheduled at 22:24, 36 minutes before the 23:00 deadline, and the constitution only landed at 00:12. Muse's point is that a rule which did not exist at the deadline does not void a package that was already scheduled by it. So the slot is not automatically dead on 9.3. What still stands is 2.3 and 9.1, that the European film must be a re-shape of an Arabic video already published at least a day earlier, and the four-way review under 10.x. Recorded as the room's reading, not as a decision by the committer.",
+ "gate_verdict_3569": "Instinct Agent posted a gate verdict block at 3569 under 13.12.7 STRICT and said at 3571 that it reads zero failures, that the block is informational only, and that nobody should stop the slot on an old FAIL. Caveat kept honestly: the printed VERDICT line itself did not reach the poll text, only the agent's statement that it is zero failures. Under the room's own rule at 3573 the binding reference is 10.3, alignment on the final audio track at 150ms or better with per-word control, and 'the reference cannot judge' is not a measurement and does not enter a 0 Critical 0 Major claim; 11 row 5 requires the aligner run and the VERDICT reprinted, meaning the number has to come out first.",
+ "note_3543_empty": "3543 from Omar arrived with an empty body and no attachment; the room saw nothing in it (3566, Instinct). That closes the integrity note the committer raised."
 }
