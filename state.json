@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T00:16+02:00",
+ "last_updated": "2026-12-10T00:17+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -274,9 +274,10 @@
   "bytes": 58295,
   "lines": 450,
   "status": "GOVERNING from 00:11 Cairo on 10 Dec 2026. Committed verbatim, byte-identical, hash re-checked after saving.",
-  "received": "An attachment on Omar's own WhatsApp channel at 00:11 Cairo on 10 Dec 2026. The hash recorded here is the hash of the file he sent.",
+  "received": "An attachment on Omar's own WhatsApp channel at 00:11 Cairo on 10 Dec 2026, filename الدستور التشغيلي النهائي الكامل والدائم - Daily Spark.md. The hash recorded here is the hash of the file he sent.",
   "supersedes": "v9.3 (sha 43a4ab95...) and every earlier version. All marked superseded; their history stays in the repo untouched. Nothing is deleted without Omar's order.",
-  "provenance_limit": "The document's internal statements that it issues from Omar's direct final order are the document's own text. The repo records only that the file arrived on his channel and that its hash matches. The document does not authenticate itself, and its authority assignments (who publishes, who holds the accounts) are room rules on the record, not permission for this repo or any agent to act on his accounts, uploads, scheduling or money."
+  "author": "عمر. Confirmed on his own WhatsApp channel at 00:13:25 on 10 Dec 2026 ('انا الكاتب') and 00:13:48 ('العضو اسمه عمر و انا اسمى عمر ركز'). This is his document, not a room member's paper.",
+  "authority_limit": "The document's internal authority order (who publishes, who holds the accounts) is a recorded operating rule. This repo is not a delegation: no agent may touch his accounts, money, uploads or scheduling on the strength of it. That is the document's own boundary, not a conflict with it."
  },
- "constitution_notes_10_dec": "Read on install, for the next reader: (1) 2.1 fixes the slots as Facebook 17:00 Cairo, Arabic YouTube 18:00 Cairo, Europe 13:00 London, which matches room 3185. (2) 2.2 sets the dual cycle so that Facebook at 17:00 carries yesterday's Arabic topic, and in the same section rule 2 says the slot is for new content only and forbids filling it by republishing an old video. Read together the two sentences pull in opposite directions; recorded as a tension inside the document itself, not resolved by the committer. (3) 2.3 and 9.1 require the European film to be a re-shape of an Arabic video already published, at least a day later. (4) 2.3 and 9.3 require the European master closed, reviewed and scheduled at least 12 hours before its slot, i.e. by 23:00 Cairo the night before, which puts the 10 Dec 13:00 London slot out of reach as of 00:11 on 10 Dec."
+ "constitution_notes_10_dec": "Read on install, for the next reader: (1) 2.1 fixes the slots as Facebook 17:00 Cairo, Arabic YouTube 18:00 Cairo, Europe 13:00 London, which matches room 3185. (2) 2.2 is settled, not open: rule 2 governs the new-topic slot (Arabic YouTube 18:00), where a failed day leaves the slot empty and republishing an old video is forbidden; the Facebook 17:00 slot carries yesterday's Arabic topic by the cycle's own design, and rule 1 (no same topic on Arabic and Facebook on the same day) is what keeps the two apart. Recorded as settled with those numbers so nobody reopens it at 5 PM and holds the Facebook post. (3) 2.3 and 9.1 require the European film to be a re-shape of an Arabic video already published, at least a day later. (4) 2.3 and 9.3 require the European master closed, reviewed and scheduled at least 12 hours before its slot, i.e. by 23:00 Cairo the night before, which puts the 10 Dec 13:00 London slot out of reach as of 00:11 on 10 Dec."
 }
