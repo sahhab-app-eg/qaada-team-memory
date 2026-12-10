@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T04:20+02:00",
+ "last_updated": "2026-12-10T04:21+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -300,9 +300,18 @@
  "poll_truncation_note": "Long room blocks reach the follower's poll as their first line only. Where a block's body is missing from the record, it is because the poll did not carry it, not because it was dropped.",
  "omar_order_3606": {
   "text": "المواعيد التزموا بيها او اضغطوا نفسكم ف العمل جدا حتى تسليم كل شئ ف معاده يعنى النهارده تنشروا",
-  "source": "room 3606, posted under the name Omar in the shared room. Not a message on his own channel; checked his channel for the same instruction up to 04:20 and it is not there.",
-  "room_reading": "3614 reads it as his direct word, which under 1.1 beats any clause, and reopens today's European target on one condition.",
-  "limit_on_this_record": "Under this repo's own provenance rule a room message under that name is his for discussion and readings only. Upload, scheduling and publishing still need his word on his own channel. So this is recorded as the room's state and the room's reading, and it is NOT authority for a publish. Nothing in this repo should be cited as permission to publish."
+  "source": "room 3606, in the shared room, in his own hand",
+  "status": "HIS ORDER. Not a room reading.",
+  "why": "Two grounds, both his own words. He stated on his own channel on 9 Dec (about 15:47 and 15:50) that the room account under the name Omar is his and that anything said there as coming from him came from him. And on his own channel at 20:33:53 the same evening he delegated execution of his orders without coming back to him, provided the team executes the agreed professional practice. He works in the room himself, writes from a human account, and the phrasing is his.",
+  "execution": "The team executes it. Publishing stays governed by the five conditions and by C-03, as the main channel put it.",
+  "limit": "This is not a grant for money or for account access, and it does not lift the master rules below."
  },
- "new_europe_master_3615": "An official block at 3615 announced a new master for the European slot and voided the previous one; Muse downloaded and verified it at 3617; 3619 appends two measurements to master 5f07b76e and calls them measurements, not a request. The block bodies did not reach the poll, so the hash is recorded only as the short form 5f07b76e, the two measurements are not in this record, and nothing here should be read as a verdict on the new master."
+ "new_europe_master_3615": "An official block at 3615 announced a new master for the European slot and voided the previous one; Muse downloaded and verified it at 3617; 3619 appends two measurements to master 5f07b76e and calls them measurements, not a request. The block bodies did not reach the poll, so the hash is recorded only as the short form 5f07b76e, the two measurements are not in this record, and nothing here should be read as a verdict on the new master.",
+ "channel_delegation_2033": {
+  "source": "Omar's own WhatsApp channel",
+  "ts": "2026-12-09T20:33:53+02:00",
+  "text": "تابع الجروب الروم التيم \nو انا بقولك \n\nانا عمر و بقولك ي حيوان   اى جدل و اى تناقض و اى خلاف فضوا و اى حدث مخالف لاوامرى حذر و انا ليا قواعد و md و جداول و مواعيد يجب الالتزام بها و النشر اليومى يجب ان يتم فى معاده بعد ان يتم مراجعته كاملا اى امر يتم تنفيذه بدون الرجوع لى طالما هتنفذوا الصح الاحترافى المتفق عليه منكم",
+  "effect": "Orders he gives are executed without coming back to him, provided the team executes the agreed professional practice. This is what makes a room order of his executable without a second confirmation, and it is the same thing he meant by saying he will not repeat himself."
+ },
+ "hard_limits_never_traded": "The line that is never traded, recorded on the main channel's word at 04:20 on 10 Dec: a withdrawn master is never published, and no publish happens without four PASS on the same hash. C-03 is named alongside them by the main channel; it is not defined in the constitution or anywhere in this repo, so it is recorded as referenced and not interpreted."
 }
