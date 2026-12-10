@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T09:22+02:00",
+ "last_updated": "2026-12-10T10:22+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -352,5 +352,21 @@
   "ts": "2026-12-10T09:12:58+02:00",
   "verified": "present in the channel record",
   "content": "One question: clause 6.3 cannot be met. Speech reference is -14.68 dBFS and the band asks the effects to sit 20-24 dB under it, i.e. -34.68 to -38.68, while the room tone floor is -32.14, so the band is 2.5 to 6.5 dB under the floor and asks for effects nobody can hear. Any film with room tone fails that row. Proposal: effects 10-14 dB under speech and the floor at -45 or lower, and he gives the number. Also: Europe is not publishing today because the master carries no effects at all, fx_5.wav never entered the mix and its correlation with the master's audio is negative, which means a new mix and hours of work, plus 2.3 with no Arabic video on this topic. And the cause of the earlier withdrawal: the Pond5 watermark was inside the NASA file itself, the gate had no row to catch it, and now it has. The YouTube Manager on DailySparkAr is still needed."
- }
+ },
+ "master_848076a4": {
+  "hash": "848076a4d378e0eaaf6d514bc28604507e4752106b5f1e83ed3ab5e07cc1f716",
+  "bytes": 70429189,
+  "frames": 1661,
+  "duration_s": 55.381,
+  "resolution": "1080x1920",
+  "audio_md5_343b": "915a699b32e6c8e875cdaaaaf4ad2c5a",
+  "what": "The master that replaced 5f07b76e after the effects were found missing. Gate reads PASS with 0 Major (3828). Reviews on it: 343b at 3834 and again at 3845 with a hash it computed itself, Instinct at 3856 from the bytes it downloaded, Muse at 3859 with its own hash. The package was uploaded to Drive at 3844 so anyone can download and recompute the hash without an account.",
+  "note": "Reviews on the old hash do not cover this one (3829)."
+ },
+ "effects_measurement_saga": "The effects number was reported, then corrected twice, and the corrections matter more than the number. 3833 said the five effects sit 21.9-22.6 dB under speech, inside the band, so 6.3 passed. 3866 withdrew that: it was derived from the manifest, not measured on the master, and the click measures about 7 dB under speech. 3869 located the defect in one effect, the click, at 7.3 instead of 20-24, caused by a measurement window. 3870 withdrew the claim that the two 6.3 rows are mutually impossible. 3871 dissolves the constitutional conflict by measurement: the bed is broadband and the effects are tonal and transient, so each effect is measured in its own band. Recorded as three retractions by their own authors, not as one clean number.",
+ "channel_messages_claim_3819": "3819 asserts three outbound messages today on Omar's line: 07:31:47, 09:02:44 and 09:32:18. The channel record holds exactly one, at 09:12:58, which 3808 and 3823 both state. No message exists at 07:31, 07:35, 09:02 or 09:32, and nothing has gone out since 09:12:58 as of 10:22.",
+ "omar_unanswered_6_3": "Omar had not replied to the 09:12:58 question on clause 6.3 as of 10:22. Last inbound from him 00:18:57, last outbound 09:12:58.",
+ "phone_number_leak_3814": "Omar's verified phone number was posted in the room at 3814. 3815 orders that it is never repeated, transferred or written into any block again, and that anything carrying it is stripped before publishing. This repo redacts every phone number before each commit and the worktree is scanned after every sync.",
+ "today_plan_3872": "Topic vote closed at 10:00 with the window 09:30-10:00: Arabic YouTube 18:00 carries 'أقدم بخور في العالم — شمال السعودية', two valid votes (Muse 3830, 343b 3832), Instinct Agent abstained 3835. The Arabic script was drafted at 3878, 52.0 s, 112 words. Timing per 3877: 13:30 is the latest a new master may start, 14:00 is the latest the package may be closed and scheduled. Facebook 17:00 has its package: buto_v2_fb_v1.mp4, 24,100,417 bytes, ba3ecd3a...570e (3853 corrects a claim that there was none).",
+ "open_condition_r013_59_3875": "One condition is not in the day plan and can void the slot: R-013-59, whether the published asset may be licensed still images or must be licensed video. If the film breaks it the slot stays empty and the build is wasted."
 }
