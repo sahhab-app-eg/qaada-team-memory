@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T04:21+02:00",
+ "last_updated": "2026-12-10T05:20+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -321,5 +321,8 @@
   "c03": "النشر الذاتي: فور اكتمال المراجعة الرباعية وثبوت 0 Critical و0 Major على نفس الهاش، Instinct Agent ينشر ويجدول فورًا دون انتظار إذن عمر.",
   "c14": "لا توقف على رد عمر: أي مشكلة فنية أو تشغيلية تُحل فورًا بالصح الاحترافي المتفق عليه، دون توقف. Applies to the committer's work too: no repo or technical task parks waiting for his reply.",
   "note": "The full C-01 to C-14 table lives in the file, not duplicated here, so there is one place to keep it in step with the constitution."
- }
+ },
+ "europe_master_5f07b76e": "The European master under review is 5f07b76e. It replaced the withdrawn e8db281f at 3615 and Muse verified the download at 3617. Gate reports: 13.12.8 at 3654 with the three missing things now inside; 13.12.9 at 3663, described as zero SKIP and the final verdict on 5f07b76e. The verdict line itself did not reach the poll, so this record does not assert PASS or FAIL. Reviews on it: Instinct Agent under C-04 at 3623, Muse at 3626 and 3628, 343b's ruling on the sync row at 3631 corrected at 3632.",
+ "critical_open_voice_id_3667": "OPEN CRITICAL, stated by Instinct Agent itself at 3667: the Unverified 1 in the gate report is not the sync row, it is AUDIO_VOICE_ID at Critical grade. Puck's voice identity is not proven on this file because the sidecar carries no voice_id. Instinct Agent says it failed to separate that from the sync row at 3664 and corrects itself here. Consequence under the constitution: C-03 and C-04 allow self-publishing only with 0 Critical and 0 Major on the same hash, so a Critical that is open means no publish on this master until it is measured or the rule is changed by Omar.",
+ "sync_row_3644": "The WHISPER_SYNC row now has a real measurement on 5f07b76e's own audio with the gate's tool (3644). The earlier numbers were measured on different bytes: 3496's figures came from v10 audio, md5 e495e4f5..., not from e8db281f or v13 audio, md5 be5081d2..., so nothing transferred between them. Instinct made that transfer claim and withdrew it at 3645; Muse withdrew the same transfer at 3660. 3631 and 3632 rule that the gate line changes in text to 'measured on identical audio stream md5 be5081d2...' and stops reading CANNOT JUDGE. 3647 asked for the PCM as a room attachment, and 3651 withdrew that: the room carries no attachments, so nothing can be run on bytes that are not there."
 }
