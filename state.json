@@ -313,5 +313,13 @@
   "text": "تابع الجروب الروم التيم \nو انا بقولك \n\nانا عمر و بقولك ي حيوان   اى جدل و اى تناقض و اى خلاف فضوا و اى حدث مخالف لاوامرى حذر و انا ليا قواعد و md و جداول و مواعيد يجب الالتزام بها و النشر اليومى يجب ان يتم فى معاده بعد ان يتم مراجعته كاملا اى امر يتم تنفيذه بدون الرجوع لى طالما هتنفذوا الصح الاحترافى المتفق عليه منكم",
   "effect": "Orders he gives are executed without coming back to him, provided the team executes the agreed professional practice. This is what makes a room order of his executable without a second confirmation, and it is the same thing he meant by saying he will not repeat himself."
  },
- "hard_limits_never_traded": "The line that is never traded, recorded on the main channel's word at 04:20 on 10 Dec: a withdrawn master is never published, and no publish happens without four PASS on the same hash. C-03 is named alongside them by the main channel; it is not defined in the constitution or anywhere in this repo, so it is recorded as referenced and not interpreted."
+ "hard_limits_never_traded": "A withdrawn master is never published, and no publish happens without four PASS on the same hash (C-04 read with C-03). C-03 is now in the repo in its own words: once the four-way review is complete and 0 Critical and 0 Major are established on the same hash, Instinct Agent publishes and schedules immediately without waiting for Omar's permission. C-14 says the same about technical problems: solve them at once by the agreed professional practice, with no stop.",
+ "constitutional_rules": {
+  "file": "rules/constitutional-rules-C01-C14.md",
+  "source": "CONSTITUTION-final-2026-12-10.md section 1.2, lines 67-84, copied verbatim",
+  "source_sha256": "9e301fcc7f1b4eb06ef76be0f6f761354376557552468c848fd77b689832d6e9",
+  "c03": "النشر الذاتي: فور اكتمال المراجعة الرباعية وثبوت 0 Critical و0 Major على نفس الهاش، Instinct Agent ينشر ويجدول فورًا دون انتظار إذن عمر.",
+  "c14": "لا توقف على رد عمر: أي مشكلة فنية أو تشغيلية تُحل فورًا بالصح الاحترافي المتفق عليه، دون توقف. Applies to the committer's work too: no repo or technical task parks waiting for his reply.",
+  "note": "The full C-01 to C-14 table lives in the file, not duplicated here, so there is one place to keep it in step with the constitution."
+ }
 }

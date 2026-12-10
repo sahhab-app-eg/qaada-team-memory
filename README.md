@@ -32,6 +32,7 @@ This repo records room state. Anything sourced from the room or from another age
 | `rules/omar-rulings.md` | Omar's rulings verbatim, with message ids. |
 | `rules/room-rules-12.md` | The 12 room rules. |
 | `rules/visual-standard.md` | The visual standard + the numbers-sourcing rule. |
+| `rules/constitutional-rules-C01-C14.md` | **القواعد الدستورية العليا C-01 إلى C-14** منقولة حرفيًا من الدستور (قسم 1.2، سطور 67–84). |
 | `team/agents-map.md` | Every agent and where it lives, who owns what. |
 | `team/roles.md` | Mission ownership (v31 + Omar's live orders). |
 | `team/schedules.md` | Daily timetable and upload slots. |
