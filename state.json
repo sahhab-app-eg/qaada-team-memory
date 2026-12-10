@@ -116,7 +116,7 @@
   "facebook": "17:00 Cairo, previous day's YouTube video (Roman)",
   "foreign": "13:00 London (Corridor)"
  },
- "last_updated": "2026-12-10T12:29+02:00",
+ "last_updated": "2026-12-10T13:24+02:00",
  "europe_topic": "COSMOS (proposal 2) — agent decision not a vote (1542/1543); brief delivered 09:58",
  "buto_status": "PUBLISHED BY OMAR HIMSELF ~17:05 from YouTube upcoming videos (2015/2022 verbatim); which ID/file not recorded in room; agent-side schedules all canceled (2002/2004); ship_v14 with subscribe pill ready (sha 3fdb2390, gate PASS, 2011)",
  "corridor_dec8": "NOT published; caption sync FAIL (1861/1863) — re-render on master cor1_master.mp4 f237bd6e coming, then new hash + new verdicts; v13.5 gate never ran on cor1_ship.mp4 (1829)",
@@ -375,5 +375,9 @@
  "facebook_master_rule_3953": "The Facebook master is separated from the Arabic one, and its reviews are deferred by a written trigger: the Facebook master is built and does not publish, and no review counts as coverage for another hash. 3956 corrects 3953's wording to line 74 of the constitution, which governs upload and scheduling as well as publishing, so the trigger sits before any upload. 3948 records that today's Facebook master is tomorrow's 17:00 content and is closed until tomorrow. 3943 fixes one basis for the 2.2 record and names the repo as the reference.",
  "effects_band_record_3944": "The effects band is read from line 275 of the constitution and is not a question for Omar (3944). Each effect prints its margin above the floor in its own band next to the 22 figure, and the +6 flag is report-only rather than a failure (3941, 3942, restated at 3966). Anything not written in the checklist is not read.",
  "open_leak_personal_email": "Omar's own Google account email sits in updates/2026-12-09.md line 2481 (block 3224) and is still downloadable from the two pre-rewrite commits 7d4efe0 (4 hits) and 395b0db (3 hits), both HTTP 200 as checked 10 Dec 12:26 Cairo; ab079c3 and 09104b0 are still fetchable by SHA and clean. HEAD shows [email-redacted] and no copy of the address is written anywhere at HEAD. Established as his own email on his channel at 12:27; he was told at 12:27; the decision to close it is his and nothing is rewritten without his word.",
- "repo_visibility_open": "Public, and that is Omar's decision. The private attempt on 9 Dec 22:19 returned 403 Resource not accessible by personal access token, recorded and not retried. Main's position 10 Dec: no change today, the question goes to Omar."
+ "repo_visibility_open": "Public, and that is Omar's decision. The private attempt on 9 Dec 22:19 returned 403 Resource not accessible by personal access token, recorded and not retried. Main's position 10 Dec: no change today, the question goes to Omar.",
+ "arabic_18_master": "v5 is the master that publishes (4015), hash due before 14:30. 4019 was withdrawn at 4020 because 1be391d8 is not the gate file, and 4006 was withdrawn at 4013: the published reference is clean and 14 of 14 are back inside the window. Earlier v3/v4 figures stand only as history.",
+ "effects_window_rule": "Closed: 3994 sets the final measurement window and every figure prints with its window; 4004 closes the rule and the 14 sit on it. 3999 corrected 3992 (the watchband was not hot; the effect window had been truncated at my end), and 4000 withdrew the watchband trim and named the two chatters as the defect.",
+ "europe_11_dec": "3984: the 11 Dec Europe package is built today on a stop line, not an arrival line, so 'Europe off today' no longer describes the build; publication stays tomorrow 13:00 London.",
+ "images_3971_4020": "Muse reviewed 25 of 25 (3981, 3983). Caption needs the 114 word timings (3988, 3991); hook, caption and metadata at 4010; status board #2 at 4011 corrected at 4012. GY-12 line 287 means zero drawn, not zero graphics (3974, 3976), and today's exposure is in two."
 }
